@@ -130,14 +130,6 @@
 
   .arrow { color: var(--fuchsia); font-size: 1.5rem; flex-shrink: 0; }
 
-  /* Season 1 is not published yet — same shape, no link. */
-  .season.pending { opacity: 0.4; background: rgba(255, 255, 255, 0.03); }
-  .season.pending h2 {
-    background: none;
-    color: var(--muted);
-    -webkit-text-fill-color: currentColor;
-  }
-
   footer {
     margin-top: 2.5rem;
     text-align: center;
@@ -172,13 +164,15 @@
     <span class="arrow" aria-hidden="true">&rarr;</span>
   </a>
 
-  <div class="season pending">
+  <a class="season" href="season1/">
+    <img src="season1/logo-ranger.png" alt="">
     <div class="season-body">
       <h2>Season 1</h2>
       <p class="year">2025</p>
-      <p class="stats">Archive coming soon</p>
+      <p class="stats">16 teams · 2 divisions · 71 matches · 4 maps</p>
     </div>
-  </div>
+    <span class="arrow" aria-hidden="true">&rarr;</span>
+  </a>
 
   <footer>
     Admins: Nas, Peppe, Åke Vader, djevulsk<br>

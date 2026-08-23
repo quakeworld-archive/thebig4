@@ -1,0 +1,3595 @@
+{
+  "Suddendeath_vs_Black_Book_1766361138683": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Milton",
+        "value": "69.8 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "Milton",
+        "value": "63.6%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Milton",
+        "value": "12.6 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "andeh",
+        "value": "51.2% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "carapace",
+        "value": "43.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Milton",
+        "value": "4.4 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Milton",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Milton",
+        "value": "+13284",
+        "detail": "54583 given / 41299 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Polonez_vs_the_Suicide_Quad_1764283342260": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "mutilator",
+        "value": "62.8 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "mutilator",
+        "value": "63.2%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "mutilator",
+        "value": "11.8 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "conan",
+        "value": "46.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "er",
+        "value": "44.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "mutilator",
+        "value": "4.2 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ThundeR",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "mutilator",
+        "value": "+9121",
+        "detail": "45587 given / 36466 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "The_Axemen_vs_Slackers_1764239606631": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "zero",
+        "value": "79.8 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "zero",
+        "value": "73.8%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "tco.........axe",
+        "value": "10.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "grisling",
+        "value": "44.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "phren",
+        "value": "39.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "zero",
+        "value": "6.5 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ParadokS",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "zero",
+        "value": "+16743",
+        "detail": "43215 given / 26472 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Gubbgrottan_vs_Death_Dealers_1764112840388": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "niw",
+        "value": "66.5 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "niw",
+        "value": "61.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "D2•Hammer",
+        "value": "9.6 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "D2•sailor",
+        "value": "56.2% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "D2•sailor",
+        "value": "52.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "xero",
+        "value": "4.4 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "D2•Hammer",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "niw",
+        "value": "+12909",
+        "detail": "41833 given / 28924 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Fraggers_United_vs_Death_Dealers_Shadows_1763934920113": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Pit",
+        "value": "50.5 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "rusti _FU_",
+        "value": "59.5%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Pit",
+        "value": "9.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "raket",
+        "value": "45.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "franz",
+        "value": "35.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "myca",
+        "value": "5.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "raket",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "rusti _FU_",
+        "value": "+4086",
+        "detail": "29589 given / 25503 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Koff_vs_Bear_Beer_Balalaika_1763933197496": {
+    "awards": []
+  },
+  "Tribe_of_Tjernobyl_vs_RetroRockets_1763681847795": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "ToT_slime",
+        "value": "74.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "ToT_slime",
+        "value": "71.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "ToT_lethalwiz",
+        "value": "9.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ToT_lethalwiz",
+        "value": "51.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ToT_jOn",
+        "value": "38.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "paniagua",
+        "value": "6.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ToT_jOn",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "ToT_slime",
+        "value": "+12114",
+        "detail": "31409 given / 19295 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "The_Axemen_vs_Polonez_1763669182293": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "tco.........axe",
+        "value": "69.6 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "tco.........axe",
+        "value": "56.2%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "tom",
+        "value": "12.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "maCLer",
+        "value": "45.6% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "maCLer",
+        "value": "42.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "tco.........axe",
+        "value": "4.6 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "maCLer",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "tco.........axe",
+        "value": "+8294",
+        "detail": "56278 given / 47984 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "WO301": {
+    "awards": []
+  },
+  "WO231": {
+    "awards": []
+  },
+  "Bear_Beer_Balalaika_vs_Death_Dealers_1763590298135": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "D2•sailor",
+        "value": "59.8 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "gLAd",
+        "value": "53.5%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "MAX POWER",
+        "value": "10.8 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "D2•sailor",
+        "value": "55.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "D2•plast",
+        "value": "50.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "gLAd",
+        "value": "4.5 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "MAX POWER",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "D2•Hammer",
+        "value": "+5361",
+        "detail": "41450 given / 36089 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Koff_vs_Gubbgrottan_1763502057245": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "niw",
+        "value": "58.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "niw",
+        "value": "68.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "himmu",
+        "value": "12.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "Gamer",
+        "value": "45.8% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "Gamer",
+        "value": "39.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "niw",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Gamer",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "niw",
+        "value": "+9106",
+        "detail": "27367 given / 18261 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "the_Suicide_Quad_vs_Slackers_1763367820903": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "zero",
+        "value": "74.8 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "zero",
+        "value": "71.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "zero",
+        "value": "11.5 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "grisling",
+        "value": "50.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "grisling",
+        "value": "55.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "zero",
+        "value": "6.5 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "grisling",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "zero",
+        "value": "+19342",
+        "detail": "46351 given / 27009 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Suddendeath_vs_Hell_Xpress_1763331535855": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "carapace",
+        "value": "73.2 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "carapace",
+        "value": "62.8%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "carapace",
+        "value": "11.4 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "andeh",
+        "value": "52.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "XantoM",
+        "value": "49.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "carapace",
+        "value": "4.4 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "carapace",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "carapace",
+        "value": "+13332",
+        "detail": "55478 given / 42146 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Death_Dealers_Shadows_vs_RetroRockets_1763309916181": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "hangtime",
+        "value": "72.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "hangtime",
+        "value": "72.5%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "paniagua",
+        "value": "10.5 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "raket",
+        "value": "43.8% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "spokz",
+        "value": "40.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "hangtime",
+        "value": "5.5 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "hangtime",
+        "value": "3.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "gt•gore",
+        "value": "+11642",
+        "detail": "37859 given / 26217 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Tribe_of_Tjernobyl_vs_Fraggers_United_1763106420522": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "ToT_slime",
+        "value": "67.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "ToT_slime",
+        "value": "65.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "ToT_slime",
+        "value": "11.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ToT_lethalwiz",
+        "value": "47.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ToT_lethalwiz",
+        "value": "45.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "rusti _FU_",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ToT_slime",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "ToT_slime",
+        "value": "+11180",
+        "detail": "33385 given / 22205 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "WO225": {
+    "awards": []
+  },
+  "WO229": {
+    "awards": []
+  },
+  "WO204": {
+    "awards": []
+  },
+  "Polonez_vs_Suddendeath_1762553749722": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "carapace",
+        "value": "70.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "XantoM",
+        "value": "64.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "XantoM",
+        "value": "12.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "carapace",
+        "value": "45.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "bps",
+        "value": "48.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "lac",
+        "value": "3.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "carapace",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "carapace",
+        "value": "+9796",
+        "detail": "34189 given / 24393 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Polonez_vs_Black_Book_1762464948816": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Milton",
+        "value": "104.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "Milton",
+        "value": "71.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Milton",
+        "value": "10.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "Javve",
+        "value": "48.5% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Milton",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Javve",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Milton",
+        "value": "+19387",
+        "detail": "42777 given / 23390 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Gubbgrottan_vs_Sick_Kunts_1762463778556": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "rokky",
+        "value": "67.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "kane",
+        "value": "57.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "niw",
+        "value": "13.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "gosciu",
+        "value": "46.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "gosciu",
+        "value": "49.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "niw",
+        "value": "4.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "rokky",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "gosciu",
+        "value": "+3316",
+        "detail": "32898 given / 29582 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Gubbgrottan_vs_Fraggers_United_1762447786011": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Mille",
+        "value": "95.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "Mille",
+        "value": "71.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Mille",
+        "value": "10.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "himmu",
+        "value": "47.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "mazer",
+        "value": "5.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "rusti _FU_",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Mille",
+        "value": "+17083",
+        "detail": "39364 given / 22281 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Death_Dealers_Shadows_vs_Bear_Beer_Balalaika_1762378061832": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "gLAd",
+        "value": "76.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "gLAd",
+        "value": "73.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "MAX POWER",
+        "value": "14.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ass",
+        "value": "44.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "myca",
+        "value": "47.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "gLAd",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "MAX POWER",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "gLAd",
+        "value": "+14176",
+        "detail": "34990 given / 20814 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "the_Suicide_Quad_vs_RetroRockets_1762377832886": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "elguapo",
+        "value": "89.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "muttan",
+        "value": "73.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "muttan",
+        "value": "13.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "nas",
+        "value": "44.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "peppe",
+        "value": "44.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "muttan",
+        "value": "5.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ocoini",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "muttan",
+        "value": "+17686",
+        "detail": "39169 given / 21483 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Tribe_of_Tjernobyl_vs_Polonez_1762295445644": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "tom",
+        "value": "84.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "tom",
+        "value": "74.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "maCLer",
+        "value": "12.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ToT_Unicorn",
+        "value": "49.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ThundeR",
+        "value": "46.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "maCLer",
+        "value": "4.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ToT_Oddjob",
+        "value": "3.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "tom",
+        "value": "+16035",
+        "detail": "32111 given / 16076 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Koff_vs_Polonez_1762212061396": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "maCLer",
+        "value": "68.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "tom",
+        "value": "64.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "tom",
+        "value": "11.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "maCLer",
+        "value": "43.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "ThundeR",
+        "value": "4.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ThundeR",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "tom",
+        "value": "+7453",
+        "detail": "25464 given / 18011 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Suddendeath_vs_Black_Book_1762207374109": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Milton",
+        "value": "70.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "carapace",
+        "value": "59.7%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Milton",
+        "value": "10.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "andeh",
+        "value": "56.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "Milton",
+        "value": "49.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "wimsuit",
+        "value": "4.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Milton",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Milton",
+        "value": "+6433",
+        "detail": "32156 given / 25723 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "the_Suicide_Quad_vs_Polonez_1762124001981": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "maCLer",
+        "value": "66.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "peppe",
+        "value": "57.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "peppe",
+        "value": "18.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "djevulsk",
+        "value": "48.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ThundeR",
+        "value": "50.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "mutilator",
+        "value": "4.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ThundeR",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "ThundeR",
+        "value": "+4863",
+        "detail": "27894 given / 23031 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Slackers_vs_The_Axemen_1762123047264": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "zero",
+        "value": "66.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "zero",
+        "value": "67.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "bar.........axe",
+        "value": "11.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "grisling",
+        "value": "46.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "mac.........axe",
+        "value": "44.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "zero",
+        "value": "4.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "phren",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "zero",
+        "value": "+9831",
+        "detail": "29974 given / 20143 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Death_Dealers_vs_Koff_1762037446585": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Gamer",
+        "value": "64.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "Gamer",
+        "value": "60.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Gamer",
+        "value": "10.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "D2•sailor",
+        "value": "48.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "eh",
+        "value": "45.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "D2•plast",
+        "value": "4.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Gamer",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Gamer",
+        "value": "+8089",
+        "detail": "31056 given / 22967 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Black_Book_vs_the_Suicide_Quad_1761774428670": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Milton",
+        "value": "98.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "Milton",
+        "value": "78.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Milton",
+        "value": "13.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "stepcop",
+        "value": "53.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Milton",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Milton",
+        "value": "3.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Milton",
+        "value": "+19857",
+        "detail": "40906 given / 21049 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Tribe_of_Tjernobyl_vs_Black_Book_1761687427427": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "sae",
+        "value": "101.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "sae",
+        "value": "80.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Milton",
+        "value": "11.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "stepcop",
+        "value": "52.5% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ToT_lethalwiz",
+        "value": "45.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Milton",
+        "value": "5.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Creature",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Milton",
+        "value": "+16415",
+        "detail": "36180 given / 19765 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Black_Book_vs_Koff_1761513584355": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Milton",
+        "value": "97.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "Milton",
+        "value": "74.7%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "stepcop",
+        "value": "12.5 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "Javve",
+        "value": "51.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "eh",
+        "value": "43.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Milton",
+        "value": "6.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Milton",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Milton",
+        "value": "+20307",
+        "detail": "42253 given / 21946 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Tribe_of_Tjernobyl_vs_Death_Dealers_1761266646379": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "D2•Hammer",
+        "value": "75.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "D2•Hammer",
+        "value": "67.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "D2•Hammer",
+        "value": "11.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "D2•sailor",
+        "value": "53.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ToT_Oddjob",
+        "value": "67.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "D2•plast",
+        "value": "5.5 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "D2•plast",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "D2•Hammer",
+        "value": "+10520",
+        "detail": "32100 given / 21580 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Gubbgrottan_vs_Hell_Xpress_1761250993695": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "splash",
+        "value": "79.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "realpit",
+        "value": "73.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "splash",
+        "value": "10.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ok98",
+        "value": "46.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "realpit",
+        "value": "4.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "mazer",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "realpit",
+        "value": "+14133",
+        "detail": "34825 given / 20692 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Polonez_vs_Death_Dealers_1761174866931": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "D2•Hammer",
+        "value": "58.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "D2•sailor",
+        "value": "55.7%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "D2•sailor",
+        "value": "14.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "D2•sailor",
+        "value": "51.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ThundeR",
+        "value": "46.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "D2•Hammer",
+        "value": "5.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "tom",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "D2•sailor",
+        "value": "+3860",
+        "detail": "28863 given / 25003 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Koff_vs_Suddendeath_1761165316402": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "andeh",
+        "value": "99.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "andeh",
+        "value": "79.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "carapace",
+        "value": "16.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "andeh",
+        "value": "58.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "eh",
+        "value": "46.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "andeh",
+        "value": "7.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "andeh",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "andeh",
+        "value": "+21190",
+        "detail": "41456 given / 20266 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "The_Axemen_vs_Fraggers_United_1761162683140": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "tco.........axe",
+        "value": "86.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "trl.........axe",
+        "value": "70.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "rusti _FU_",
+        "value": "13.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "mac.........axe",
+        "value": "50.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "pre.........axe",
+        "value": "4.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "mac.........axe",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "tco.........axe",
+        "value": "+13778",
+        "detail": "39682 given / 25904 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Gubbgrottan_vs_Bear_Beer_Balalaika_1761077762162": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Zepp",
+        "value": "56.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "mazer",
+        "value": "55.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Zepp",
+        "value": "13.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "xero",
+        "value": "46.5% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "niw",
+        "value": "55.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Mille",
+        "value": "6.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "MAX POWER",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "mazer",
+        "value": "+5593",
+        "detail": "29082 given / 23489 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Death_Dealers_vs_the_Suicide_Quad_1760996414493": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "nas",
+        "value": "71.5 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "nas",
+        "value": "67.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "D2•Hammer",
+        "value": "12.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "D2•sailor",
+        "value": "50.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "mutilator",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "D2•coj",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "mutilator",
+        "value": "+11741",
+        "detail": "36354 given / 24613 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Slackers_vs_Sick_Kunts_1760909516316": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "zero",
+        "value": "68.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "zero",
+        "value": "60.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "zero",
+        "value": "13.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "kane",
+        "value": "48.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "phren",
+        "value": "50.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "zero",
+        "value": "5.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "phren",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "zero",
+        "value": "+4282",
+        "detail": "30673 given / 26391 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Koff_vs_RetroRockets_1760904766998": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "eh",
+        "value": "83.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "eh",
+        "value": "73.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "paniagua",
+        "value": "10.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "Scenic",
+        "value": "46.5% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "gt•gore",
+        "value": "43.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Scenic",
+        "value": "4.5 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "wallu",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "eh",
+        "value": "+15977",
+        "detail": "35369 given / 19392 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Hell_Xpress_vs_The_Axemen_1760560652428": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "realpit",
+        "value": "71.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "realpit",
+        "value": "72.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "realpit",
+        "value": "9.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ok98",
+        "value": "45.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "pep.........axe",
+        "value": "52.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Xerial",
+        "value": "4.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ok98",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "realpit",
+        "value": "+12069",
+        "detail": "32030 given / 19961 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Death_Dealers_Shadows_vs_Slackers_1760473648420": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "grisling",
+        "value": "93.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "grisling",
+        "value": "82.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "myca",
+        "value": "12.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "grisling",
+        "value": "49.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "ParadokS",
+        "value": "5.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ParadokS",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "ParadokS",
+        "value": "+17765",
+        "detail": "39536 given / 21771 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Fraggers_United_vs_Bear_Beer_Balalaika_1760469634026": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "MAX POWER",
+        "value": "82.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "gLAd",
+        "value": "69.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "MAX POWER",
+        "value": "13.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "Zepp",
+        "value": "51.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "MAX POWER",
+        "value": "46.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "gLAd",
+        "value": "5.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "MAX POWER",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "MAX POWER",
+        "value": "+13740",
+        "detail": "37375 given / 23635 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Hell_Xpress_vs_Sick_Kunts_1760300693853": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "realpit",
+        "value": "87.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "realpit",
+        "value": "71.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "realpit",
+        "value": "14.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ok98",
+        "value": "48.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "Xerial",
+        "value": "4.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "gosciu",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "realpit",
+        "value": "+16450",
+        "detail": "39100 given / 22650 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Tribe_of_Tjernobyl_vs_Suddendeath_1760041188910": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "carapace",
+        "value": "90.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "XantoM",
+        "value": "79.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "XantoM",
+        "value": "8.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "carapace",
+        "value": "54.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "carapace",
+        "value": "41.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "XantoM",
+        "value": "6.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ToT_slime",
+        "value": "3.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "XantoM",
+        "value": "+19487",
+        "detail": "35793 given / 16306 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "RetroRockets_vs_Death_Dealers_1760011277074": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "D2•sailor",
+        "value": "74.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "D2•coj",
+        "value": "66.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "D2•sailor",
+        "value": "11.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "D2•sailor",
+        "value": "52.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "D2•sailor",
+        "value": "55.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "D2•Hammer",
+        "value": "5.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "D2•Hammer",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "D2•sailor",
+        "value": "+9415",
+        "detail": "31930 given / 22515 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Sick_Kunts_vs_The_Axemen_1759868215558": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "gosciu",
+        "value": "83.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "gosciu",
+        "value": "57.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "gosciu",
+        "value": "13.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "gosciu",
+        "value": "50.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "tim.........axe",
+        "value": "46.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "kane",
+        "value": "3.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "tim.........axe",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "gosciu",
+        "value": "+5499",
+        "detail": "34868 given / 29369 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "RetroRockets_vs_Polonez_1759789854452": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "ThundeR",
+        "value": "83.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "tom",
+        "value": "90.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "maCLer",
+        "value": "11.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ThundeR",
+        "value": "43.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ThundeR",
+        "value": "37.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "ThundeR",
+        "value": "4.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "tom",
+        "value": "2.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "tom",
+        "value": "+16527",
+        "detail": "30543 given / 14016 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Gubbgrottan_vs_The_Axemen_1759781744291": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "mazer",
+        "value": "70.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "mazer",
+        "value": "67.7%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "mazer",
+        "value": "12.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "xero",
+        "value": "48.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "mazer",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Mille",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "mazer",
+        "value": "+9788",
+        "detail": "31969 given / 22181 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Tribe_of_Tjernobyl_vs_RetroRockets_1759748327408": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "ToT_slime",
+        "value": "69.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "ToT_slime",
+        "value": "71.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "ToT_slime",
+        "value": "10.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ToT_lethalwiz",
+        "value": "54.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ToT_lethalwiz",
+        "value": "45.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "ocoini",
+        "value": "5.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ToT_slime",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "ToT_slime",
+        "value": "+10022",
+        "detail": "30735 given / 20713 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Slackers_vs_Hell_Xpress_1759702696734": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "grisling",
+        "value": "61.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "zero",
+        "value": "64.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "realpit",
+        "value": "13.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "grisling",
+        "value": "48.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ok98",
+        "value": "42.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "phren",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "phren",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "zero",
+        "value": "+4667",
+        "detail": "24691 given / 20024 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Fraggers_United_vs_Death_Dealers_Shadows_1759694156942": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "raket",
+        "value": "61.5 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "tumult",
+        "value": "57.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "myca",
+        "value": "10.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "raket",
+        "value": "52.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "Pit",
+        "value": "43.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "raket",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "kippo _FU_",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "raket",
+        "value": "+5361",
+        "detail": "24116 given / 18755 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Suddendeath_vs_Death_Dealers_1759268590587": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "carapace",
+        "value": "83.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "carapace",
+        "value": "65.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "carapace",
+        "value": "10.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "andeh",
+        "value": "54.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "D2•sailor",
+        "value": "52.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "D2•plast",
+        "value": "4.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "lac",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "carapace",
+        "value": "+9884",
+        "detail": "35337 given / 25453 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Black_Book_vs_RetroRockets_1759266356829": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "wimsuit",
+        "value": "96.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "wimsuit",
+        "value": "83.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "wimsuit",
+        "value": "24.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "stepcop",
+        "value": "51.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "paniagua",
+        "value": "43.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "paniagua",
+        "value": "5.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "sae",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Javve",
+        "value": "+8647",
+        "detail": "27561 given / 18914 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "The_Axemen_vs_Bear_Beer_Balalaika_1759264814317": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "tco.........axe",
+        "value": "65.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "tim.........axe",
+        "value": "58.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "tim.........axe",
+        "value": "12.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "Zepp",
+        "value": "50.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "gLAd",
+        "value": "3.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "SS",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "tim.........axe",
+        "value": "+4023",
+        "detail": "28674 given / 24651 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Gubbgrottan_vs_Slackers_1759179747482": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "zero",
+        "value": "68.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "zero",
+        "value": "66.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "mazer",
+        "value": "14.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "grisling",
+        "value": "52.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "mazer",
+        "value": "4.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Mille",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "zero",
+        "value": "+9349",
+        "detail": "29413 given / 20064 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Suddendeath_vs_the_Suicide_Quad_1759178057416": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "andeh",
+        "value": "81.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "XantoM",
+        "value": "72.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "andeh",
+        "value": "12.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "andeh",
+        "value": "60.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "peppe",
+        "value": "55.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "andeh",
+        "value": "4.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "XantoM",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "XantoM",
+        "value": "+11294",
+        "detail": "30077 given / 18783 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Bear_Beer_Balalaika_vs_Sick_Kunts_1759177899787": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Xunito",
+        "value": "79.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "rokky",
+        "value": "63.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "gLAd",
+        "value": "13.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "kane",
+        "value": "50.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "gosciu",
+        "value": "41.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "rokky",
+        "value": "4.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "gLAd",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "gosciu",
+        "value": "+9715",
+        "detail": "37431 given / 27716 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "The_Axemen_vs_Death_Dealers_Shadows_1759177848266": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "tco.........axe",
+        "value": "77.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "pre.........axe",
+        "value": "68.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "axa.........axe",
+        "value": "13.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "raket",
+        "value": "43.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "raket",
+        "value": "40.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "tco.........axe",
+        "value": "5.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "bar.........axe",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "tco.........axe",
+        "value": "+11672",
+        "detail": "35400 given / 23728 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Bear_Beer_Balalaika_vs_Slackers_1758835234575": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "zero",
+        "value": "80.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "zero",
+        "value": "78.7%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "zero",
+        "value": "10.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "Zepp",
+        "value": "46.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "ParadokS",
+        "value": "47.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "zero",
+        "value": "5.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "zero",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "grisling",
+        "value": "+13867",
+        "detail": "32473 given / 18606 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Tribe_of_Tjernobyl_vs_Koff_1758831999036": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "eh",
+        "value": "71.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "eh",
+        "value": "78.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "eh",
+        "value": "9.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "eh",
+        "value": "46.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "wallu",
+        "value": "40.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "ToT_slime",
+        "value": "3.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Gamer",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "eh",
+        "value": "+13029",
+        "detail": "30457 given / 17428 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Death_Dealers_vs_Black_Book_1758749368283": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Milton",
+        "value": "89.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "Milton",
+        "value": "71.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "Milton",
+        "value": "11.7 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "D2•sailor",
+        "value": "51.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "sae",
+        "value": "56.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "D2•plast",
+        "value": "4.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Milton",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Milton",
+        "value": "+14380",
+        "detail": "39121 given / 24741 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Sick_Kunts_vs_Death_Dealers_Shadows_1758743822524": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "Xunito",
+        "value": "101.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "Xunito",
+        "value": "76.7%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "tumult",
+        "value": "14.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "kane",
+        "value": "50.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "rokky",
+        "value": "4.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "rokky",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "Xunito",
+        "value": "+17976",
+        "detail": "39736 given / 21760 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "RetroRockets_vs_Suddendeath_1758664106416": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "andeh",
+        "value": "114.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "XantoM",
+        "value": "87.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "andeh",
+        "value": "12.0 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "andeh",
+        "value": "59.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "-",
+        "value": "N/A",
+        "icon": "lightning",
+        "detail": "DM3 only"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "carapace",
+        "value": "5.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "XantoM",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "XantoM",
+        "value": "+26248",
+        "detail": "39960 given / 13712 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Bear_Beer_Balalaika_vs_Hell_Xpress_1758658753404": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "realpit",
+        "value": "70.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "realpit",
+        "value": "71.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "realpit",
+        "value": "9.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "Zepp",
+        "value": "48.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "Zepp",
+        "value": "45.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "realpit",
+        "value": "4.3 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Zepp",
+        "value": "2.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "realpit",
+        "value": "+11214",
+        "detail": "30332 given / 19118 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Death_Dealers_Shadows_vs_Hell_Xpress_1758572558264": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "realpit",
+        "value": "98.3 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "realpit",
+        "value": "90.7%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "realpit",
+        "value": "9.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ok98",
+        "value": "45.7% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "tumult",
+        "value": "34.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "ok98",
+        "value": "4.7 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "realpit",
+        "value": "1.5 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "realpit",
+        "value": "+22921",
+        "detail": "35820 given / 12899 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "Tribe_of_Tjernobyl_vs_the_Suicide_Quad_1758490059049": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "nas",
+        "value": "77.0 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "nas",
+        "value": "72.0%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "mutilator",
+        "value": "10.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "ToT_gnoffa",
+        "value": "52.3% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "peppe",
+        "value": "50.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "mutilator",
+        "value": "4.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "ToT_slime",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "mutilator",
+        "value": "+12213",
+        "detail": "32182 given / 19969 taken",
+        "icon": "medal"
+      }
+    ]
+  },
+  "the_Suicide_Quad_vs_Koff_1758055588863": {
+    "awards": [
+      {
+        "title": "Top Fragger",
+        "player": "muttan",
+        "value": "55.7 frags/map",
+        "icon": "skull"
+      },
+      {
+        "title": "Most Efficient",
+        "player": "muttan",
+        "value": "67.3%",
+        "icon": "efficiency"
+      },
+      {
+        "title": "RL Killer",
+        "player": "muttan",
+        "value": "11.3 kills/map",
+        "icon": "rocket"
+      },
+      {
+        "title": "Sharpshooter",
+        "player": "eh",
+        "value": "42.0% SG",
+        "icon": "shotgun"
+      },
+      {
+        "title": "Shafter",
+        "player": "wallu",
+        "value": "42.0% LG",
+        "detail": "DM3 only",
+        "icon": "lightning"
+      },
+      {
+        "title": "Quadrunner",
+        "player": "muttan",
+        "value": "6.0 pickups/map",
+        "icon": "quad"
+      },
+      {
+        "title": "Pentstealer",
+        "player": "Gamer",
+        "value": "1.0 pickups/map",
+        "detail": "Schloss/DM3",
+        "icon": "pentagram"
+      },
+      {
+        "title": "Damage Dealer (given - taken)",
+        "player": "muttan",
+        "value": "+7645",
+        "detail": "28020 given / 20375 taken",
+        "icon": "medal"
+      }
+    ]
+  }
+}

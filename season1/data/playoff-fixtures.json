@@ -1,0 +1,261 @@
+{
+  "success": true,
+  "fixtures": {
+    "1": {
+      "semifinals": [
+        {
+          "id": 230,
+          "division": 1,
+          "week": 99,
+          "team1": "Suddendeath",
+          "team2": "Hell Xpress",
+          "team1_maps_won": 3,
+          "team2_maps_won": 2,
+          "status": "completed",
+          "result": "3-2",
+          "match_date": null,
+          "match_report_id": "Suddendeath_vs_Hell_Xpress_1763331535855",
+          "walkover_team": null
+        },
+        {
+          "id": 231,
+          "division": 1,
+          "week": 99,
+          "team1": "Sick Kunts",
+          "team2": "Black Book",
+          "team1_maps_won": 0,
+          "team2_maps_won": 3,
+          "status": "completed",
+          "result": "0-3",
+          "match_date": null,
+          "match_report_id": "WO231",
+          "walkover_team": "Sick Kunts"
+        }
+      ],
+      "finals": [
+        {
+          "id": 300,
+          "division": 1,
+          "week": 100,
+          "team1": "Suddendeath",
+          "team2": "Black Book",
+          "team1_maps_won": 3,
+          "team2_maps_won": 2,
+          "status": "completed",
+          "result": "3-2",
+          "match_date": null,
+          "match_report_id": "Suddendeath_vs_Black_Book_1766361138683",
+          "walkover_team": null,
+          "isThirdPlace": false
+        },
+        {
+          "id": 301,
+          "division": 1,
+          "week": 100,
+          "team1": "Hell Xpress",
+          "team2": "Sick Kunts",
+          "team1_maps_won": 3,
+          "team2_maps_won": 0,
+          "status": "completed",
+          "result": "3-0",
+          "match_date": null,
+          "match_report_id": "WO301",
+          "walkover_team": "Sick Kunts",
+          "isThirdPlace": true
+        }
+      ]
+    },
+    "2": {
+      "semifinals": [
+        {
+          "id": 232,
+          "division": 2,
+          "week": 99,
+          "team1": "The Axemen",
+          "team2": "Polonez",
+          "team1_maps_won": 3,
+          "team2_maps_won": 2,
+          "status": "completed",
+          "result": "3-2",
+          "match_date": null,
+          "match_report_id": "The_Axemen_vs_Polonez_1763669182293",
+          "walkover_team": null
+        },
+        {
+          "id": 233,
+          "division": 2,
+          "week": 99,
+          "team1": "the Suicide Quad",
+          "team2": "Slackers",
+          "team1_maps_won": 1,
+          "team2_maps_won": 3,
+          "status": "completed",
+          "result": "1-3",
+          "match_date": null,
+          "match_report_id": "the_Suicide_Quad_vs_Slackers_1763367820903",
+          "walkover_team": null
+        }
+      ],
+      "finals": [
+        {
+          "id": 302,
+          "division": 2,
+          "week": 100,
+          "team1": "The Axemen",
+          "team2": "Slackers",
+          "team1_maps_won": 1,
+          "team2_maps_won": 3,
+          "status": "completed",
+          "result": "1-3",
+          "match_date": null,
+          "match_report_id": "The_Axemen_vs_Slackers_1764239606631",
+          "walkover_team": null,
+          "isThirdPlace": false
+        },
+        {
+          "id": 303,
+          "division": 2,
+          "week": 100,
+          "team1": "Polonez",
+          "team2": "the Suicide Quad",
+          "team1_maps_won": 2,
+          "team2_maps_won": 3,
+          "status": "completed",
+          "result": "2-3",
+          "match_date": null,
+          "match_report_id": "Polonez_vs_the_Suicide_Quad_1764283342260",
+          "walkover_team": null,
+          "isThirdPlace": true
+        }
+      ]
+    },
+    "3": {
+      "semifinals": [
+        {
+          "id": 235,
+          "division": 3,
+          "week": 99,
+          "team1": "Koff",
+          "team2": "Gubbgrottan",
+          "team1_maps_won": 1,
+          "team2_maps_won": 3,
+          "status": "completed",
+          "result": "1-3",
+          "match_date": null,
+          "match_report_id": "Koff_vs_Gubbgrottan_1763502057245",
+          "walkover_team": null
+        },
+        {
+          "id": 237,
+          "division": 3,
+          "week": 99,
+          "team1": "Bear Beer Balalaika",
+          "team2": "Death Dealers",
+          "team1_maps_won": 1,
+          "team2_maps_won": 3,
+          "status": "completed",
+          "result": "1-3",
+          "match_date": null,
+          "match_report_id": "Bear_Beer_Balalaika_vs_Death_Dealers_1763590298135",
+          "walkover_team": null
+        }
+      ],
+      "finals": [
+        {
+          "id": 298,
+          "division": 3,
+          "week": 100,
+          "team1": "Gubbgrottan",
+          "team2": "Death Dealers",
+          "team1_maps_won": 3,
+          "team2_maps_won": 2,
+          "status": "completed",
+          "result": "3-2",
+          "match_date": null,
+          "match_report_id": "Gubbgrottan_vs_Death_Dealers_1764112667437",
+          "walkover_team": null,
+          "isThirdPlace": false
+        },
+        {
+          "id": 299,
+          "division": 3,
+          "week": 100,
+          "team1": "Koff",
+          "team2": "Bear Beer Balalaika",
+          "team1_maps_won": 3,
+          "team2_maps_won": 2,
+          "status": "completed",
+          "result": "3-2",
+          "match_date": null,
+          "match_report_id": "Koff_vs_Bear_Beer_Balalaika_1763933197496",
+          "walkover_team": null,
+          "isThirdPlace": true
+        }
+      ]
+    },
+    "4": {
+      "semifinals": [
+        {
+          "id": 238,
+          "division": 4,
+          "week": 99,
+          "team1": "Tribe of Tjernobyl",
+          "team2": "Fraggers United",
+          "team1_maps_won": 3,
+          "team2_maps_won": 0,
+          "status": "completed",
+          "result": "3-0",
+          "match_date": null,
+          "match_report_id": "Tribe_of_Tjernobyl_vs_Fraggers_United_1763106420522",
+          "walkover_team": null
+        },
+        {
+          "id": 239,
+          "division": 4,
+          "week": 99,
+          "team1": "Death Dealers Shadows",
+          "team2": "RetroRockets",
+          "team1_maps_won": 1,
+          "team2_maps_won": 3,
+          "status": "completed",
+          "result": "1-3",
+          "match_date": null,
+          "match_report_id": "Death_Dealers_Shadows_vs_RetroRockets_1763309916181",
+          "walkover_team": null
+        }
+      ],
+      "finals": [
+        {
+          "id": 290,
+          "division": 4,
+          "week": 100,
+          "team1": "Tribe of Tjernobyl",
+          "team2": "RetroRockets",
+          "team1_maps_won": 3,
+          "team2_maps_won": 0,
+          "status": "completed",
+          "result": "3-0",
+          "match_date": null,
+          "match_report_id": "Tribe_of_Tjernobyl_vs_RetroRockets_1763681847795",
+          "walkover_team": null,
+          "isThirdPlace": false
+        },
+        {
+          "id": 291,
+          "division": 4,
+          "week": 100,
+          "team1": "Fraggers United",
+          "team2": "Death Dealers Shadows",
+          "team1_maps_won": 1,
+          "team2_maps_won": 3,
+          "status": "completed",
+          "result": "1-3",
+          "match_date": null,
+          "match_report_id": "Fraggers_United_vs_Death_Dealers_Shadows_1763934920113",
+          "walkover_team": null,
+          "isThirdPlace": true
+        }
+      ]
+    }
+  }
+}

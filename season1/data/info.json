@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "posts": [
+    {
+      "id": "info-22",
+      "type": "Info",
+      "title": "Updated Playoffs Rules",
+      "content": "The playoffs are here! We’ve made a small rule change, so please take a moment to check the updated rules. Good luck and have fun!\n\nBest of 5 Maps (first to three map wins)\n\n1. Random (cmd rnd) decides first team to pick.\n2. Second map pick is by the other team.\n3. If 1-1, random map is played next (cmd rnd map3 map4). If 0-2, team trailing picks the third map.\n4. If 1-2, play remaining map of the 4 maps.\n5. If 2-2, replay the map with the smallest frag difference at full time (20:00). \n\nNote: \nAn OT game automatically becomes the map with smallest frag difference (tied at full time), regardless of frag difference after OT. In the event that two different maps went to OT, cmd rnd between those two maps to determine the last map to replay.\n\nThanks Coj for the text copy!",
+      "author": "Admin",
+      "isAdmin": true,
+      "isSticky": false,
+      "timestamp": "2025-11-10T21:50:06.923Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-21",
+      "type": "Info",
+      "title": "THE BIG 4 PLAYOFFS ARE HERE ",
+      "content": "![Playoffs](playoffs2.png)\nAnd, for the first time ever, we're unleashing an AI-Powered Power Ranking & Playoff Prediction on our great community. The algorithm has spoken, and apparently Milton is still the boss. Shocking, we know. \n\nBut here's where it gets interesting. Deep in the stats database, we found hidden patterns, unlikely heroes, and enough statistical chaos to predict upsets across all four playoff brackets. Check out the full analysis, bracket predictions, and statistical deep dive via the Playoffs tab.\n\nGood luck in playoffs all teams, and see you all on spec and community streams!",
+      "author": "Webmaster",
+      "isAdmin": true,
+      "isSticky": false,
+      "timestamp": "2025-11-09T17:18:01.073Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-20",
+      "type": "Info",
+      "title": "Week 8: Catch-Up Week",
+      "content": "We’ve reached the final week of the group stage! 🎉\nA big thank you to all participants for the effort and great games so far. I hope you’ve enjoyed the tournament and this format.\n\nThere are still a few matches left to be played before we move into the playoffs. As this is the last week, please make sure to reach out to your opponents and schedule your remaining games on the website.\n\nGood luck and have fun wrapping up the group stage!\n\nDivision X\nTribe of Tjernobyl vs Polonez\nPolonez - Suddendeath\nthe Suicide Quad - RetroRockets\nPolonez - Black Book\n\nDivision Y\nSick Kunts - Fraggers United\nGubbgrottan - Fraggers United\nGubbgrottan - Death Dealers Shadows\nGubbgrottan - Sick Kunts\nDeath Dealers Shadows - Bear Beer Balalaika\nFraggers United - Slackers\nHell Xpress - Fraggers United",
+      "author": "Admin",
+      "isAdmin": true,
+      "isSticky": false,
+      "timestamp": "2025-11-04T09:08:15.247Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-18",
+      "type": "Info",
+      "title": "10 days remaining!",
+      "content": "We're in the final week of group games, with one catch-up week to allow our Polish friends to play their remaining 5 games. That's one Polonez game expected every other day from today. Get shit done Macler! \n\nIn total 16 games remaining:\n\nDeath Dealers vs Koff\nKoff vs Polonez\nPolonez vs Suddendeath\nPolonez vs Black Book\nSuddendeath vs Black Book\nTribe of Tjernobyl vs Polonez\nthe Suicide Quad vs Polonez\nthe Suicide Quad vs RetroRockets\nDeath Dealers Shadows vs Bear Beer Balalaika\nFraggers United vs Slackers\nGubbgrottan vs Fraggers United\nGubbgrottan vs Death Dealers Shadows\nGubbgrottan vs Sick Kunts\nHell Xpress vs Fraggers United\nSick Kunts vs Fraggers United\nSlackers vs The Axemen\n\nTime to get going. Playoff awaits.",
+      "author": "Webmaster",
+      "isAdmin": true,
+      "isSticky": false,
+      "timestamp": "2025-10-30T21:27:44.138Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-17",
+      "type": "Info",
+      "title": "More stats for teams & maps!",
+      "content": "![Team & map stats](teamstats.png)\nCheck out the new Teams & Stats page! 🎉\n\nDetailed map statistics ready well ahead of playoffs strategizing and a per-team stats board for all teams (except Polonez and Fraggers United, for reasons ☠️ )\n\nConsider this a WIP version, and enjoy! 😍",
+      "author": "Webmaster",
+      "isAdmin": true,
+      "isSticky": false,
+      "timestamp": "2025-10-01T21:23:32.415Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-16",
+      "type": "Info",
+      "title": "Team updates",
+      "content": "Lethalwiz joins ToT ☢️\nXerial transfer to Hell Xpress 🔥\nbps added to Suddendeath ☠️",
+      "author": "Webmaster",
+      "isAdmin": true,
+      "isSticky": false,
+      "timestamp": "2025-09-29T17:16:28.557Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-14",
+      "type": "Info",
+      "title": "Need account?",
+      "content": "Hey big team! We have 100+ unique visitors daily - awesome. 🚀 \n\nThis probably also means we have a bunch of match reports & comment fields lurkers, without an account to react or comment. You don’t need to be a signed up player to do so.\n\nGet one! Just hit Log in button > Request account. ",
+      "author": "Webmaster",
+      "isAdmin": true,
+      "isSticky": false,
+      "timestamp": "2025-09-25T06:46:33.525Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-12",
+      "type": "Info",
+      "title": "Add your scheduled games here",
+      "content": "![schedule](schedule.png)\nSome of you may have been hoping for a Google sheets document for this - but we went all web for this one too. 😂 \n\nYou can, and should for your fellow streamers and audience, add your scheduled games in your Division tab. This is where you will also find the games.\n\nA post will be made in the #thebig4 Discord chat as well. ",
+      "author": "Webmaster",
+      "isAdmin": true,
+      "isSticky": false,
+      "timestamp": "2025-09-23T18:51:57.794Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-11",
+      "type": "Info",
+      "title": "Leaderboard (beta) is up",
+      "content": "![Leaderboard](leaderboard.png)\n\n🥇🥈🥉 \n\nLeaderboards are here in a first version. We're going for (mostly) positive top rankings, but a Hall of Shame is here too. 😘\n\nReady for more player data.",
+      "author": "Webmaster",
+      "isAdmin": null,
+      "isSticky": false,
+      "timestamp": "2025-09-20T05:28:37.687Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-10",
+      "type": "Info",
+      "title": "Game stats (beta)",
+      "content": "![Game stats](game-stats.png) \n\nGame statistics and match awards are here, in beta form. More to come as the season goes on and we have more data to use. 🔥\n\nExpect leaderboards 💀",
+      "author": "Webmaster",
+      "isAdmin": null,
+      "isSticky": false,
+      "timestamp": "2025-09-18T18:42:22.133Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-9",
+      "type": "Info",
+      "title": "Week 1 games are up",
+      "content": "![Division X](/week1-1.png)\n![Division Y](/week1-2.png)\n",
+      "author": "Webmaster",
+      "isAdmin": null,
+      "isSticky": false,
+      "timestamp": "2025-09-15T06:22:23.729Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-8",
+      "type": "Info",
+      "title": "The Big 4 has started",
+      "content": "![It's go time](/tour-go-v2.png)\n\nThe divisions and fixtures are now live. 🚀\n\nCheck them out and get your games started! We regret not being able to accomodate a lower division but great games ahead in Division X and Y - with plenty of room for upsets and DM2 stomps. And that's great because they are both such conversation starters. Comment fields will be open! 🍿🔥",
+      "author": "Webmaster",
+      "isAdmin": null,
+      "isSticky": false,
+      "timestamp": "2025-09-14T21:52:22.673Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-6",
+      "type": "Info",
+      "title": "Getting ready for tournament start",
+      "content": "Signups close tomorrow Sunday 14th. Tournament kicks off Monday 15th. 🚀\nthebig4.se is now updated to serve you with the best possible player experience. \n\nHere are some of the highlights:\n\n▫️Native app experience, without downloading!\nAdd the progressive web app directly via https://thebig4.se. iOS and Android. Optimized for mobile with mobile menu.\n\n▫️Division X & Y tables & fixtures are up! Note we may still tweak the number of teams per division depending on signups or drop-offs (hope not!). Playoff structure still TBD.\n\n▫️Tournament feed is here. All info, match reports, comments in one place. Perfect for your morning commute. \n\n▫️ 💖🔥😠❓👍👎 reactions are here. Fire away!\n\n▫️ Hype chat is no more, it's now Chatterbox. If you want to call out a winner and final results already now and have it logged that you did, here's where to do it.\n\n▫️Easier log in / log out for match reporting, match report commenting and Chatterbox. Not a player, and missing account to comment? 💬 Click Login to request one. \n\nInstall the \"app\" and get ready. We're live from Monday but division talk is sure to get going already Sunday, when the divisions (probably) arrive. 🍿🍿\n\nEnjoy! 🎉",
+      "author": "Webmaster",
+      "isAdmin": null,
+      "isSticky": false,
+      "timestamp": "2025-09-13T15:45:24.877Z",
+      "isMatchReport": false
+    },
+    {
+      "id": "info-2",
+      "type": "Info",
+      "title": "Introducing The Big 4 Quakeworld Tournament",
+      "content": "![The Big 4](/thebig4.png)",
+      "author": "Webmaster",
+      "isAdmin": null,
+      "isSticky": false,
+      "timestamp": "2025-09-08T10:00:00.000Z",
+      "isMatchReport": false
+    }
+  ]
+}

@@ -1,0 +1,3359 @@
+{
+  "Suddendeath_vs_Black_Book_1766361138683": {
+    "success": true,
+    "matchReport": {
+      "id": "Suddendeath_vs_Black_Book_1766361138683",
+      "team1": "Suddendeath",
+      "team2": "Black Book",
+      "matchDate": "2025-12-20T23:00:00.000Z",
+      "reportDate": "2025-12-21T22:52:18.697Z",
+      "division": "1",
+      "week": 100,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 159,
+          "team2Score": 173,
+          "screenshot": "/thebig4/season1/screenshots/251221_4on4_-s-_vs_Book_dm3_000_1766361133990.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=185225",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 168,
+          "team2Score": 237,
+          "screenshot": "/thebig4/season1/screenshots/251221_4on4_-s-_vs_Book_schloss_000_1766361315501.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=185232",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 228,
+          "team2Score": 189,
+          "screenshot": "/thebig4/season1/screenshots/251221_4on4_-s-_vs_Book_e1m2_000_1766361316824.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=185241",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 4,
+          "name": "DM2",
+          "team1Score": 233,
+          "team2Score": 144,
+          "screenshot": "/thebig4/season1/screenshots/251221_4on4_-s-_vs_Book_dm2_000_1766361317420.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=185245",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 5,
+          "name": "DM3",
+          "team1Score": 261,
+          "team2Score": 187,
+          "screenshot": "/thebig4/season1/screenshots/251222_4on4_-s-_vs_Book_dm3_000_1766361318118.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=185249",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "3-2",
+      "winner": "Suddendeath"
+    }
+  },
+  "Polonez_vs_the_Suicide_Quad_1764283342260": {
+    "success": true,
+    "matchReport": {
+      "id": "Polonez_vs_the_Suicide_Quad_1764283342260",
+      "team1": "Polonez",
+      "team2": "the Suicide Quad",
+      "matchDate": "2025-11-26T23:00:00.000Z",
+      "reportDate": "2025-11-27T21:42:22.275Z",
+      "division": "2",
+      "week": 100,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 177,
+          "team2Score": 188,
+          "screenshot": "/thebig4/season1/screenshots/ezquake233_1764283322485.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=180115",
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 176,
+          "team2Score": 267,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs_pol_e1m2_251127_000_1764283328283.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=180124",
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 226,
+          "team2Score": 178,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs_pol_schloss_251127_000_1764283332114.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=180128",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 4,
+          "name": "DM2",
+          "team1Score": 203,
+          "team2Score": 191,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs_pol_dm2_251127_000_1764283335702.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=180131",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 5,
+          "name": "DM3",
+          "team1Score": 168,
+          "team2Score": 206,
+          "screenshot": "/thebig4/season1/screenshots/ezquake234_1764283338867.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=180135",
+          "winner": "the Suicide Quad"
+        }
+      ],
+      "overallScore": "2-3",
+      "winner": "the Suicide Quad"
+    }
+  },
+  "The_Axemen_vs_Slackers_1764239606631": {
+    "success": true,
+    "matchReport": {
+      "id": "The_Axemen_vs_Slackers_1764239606631",
+      "team1": "The Axemen",
+      "team2": "Slackers",
+      "matchDate": "2025-11-26T23:00:00.000Z",
+      "reportDate": "2025-11-27T09:33:26.645Z",
+      "division": "2",
+      "week": 100,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 246,
+          "team2Score": 188,
+          "screenshot": "/thebig4/season1/screenshots/e1m2_1764239598681.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179886",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 62,
+          "team2Score": 435,
+          "screenshot": "/thebig4/season1/screenshots/dm2_1764239600576.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179897",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 171,
+          "team2Score": 216,
+          "screenshot": "/thebig4/season1/screenshots/schloss_1764239601948.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179905",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 4,
+          "name": "DM3",
+          "team1Score": 158,
+          "team2Score": 214,
+          "screenshot": "/thebig4/season1/screenshots/dm3_1764239603807.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179912",
+          "winner": "Slackers"
+        }
+      ],
+      "overallScore": "1-3",
+      "winner": "Slackers"
+    }
+  },
+  "Gubbgrottan_vs_Death_Dealers_1764112840388": {
+    "success": true,
+    "matchReport": {
+      "id": "Gubbgrottan_vs_Death_Dealers_1764112840388",
+      "team1": "Gubbgrottan",
+      "team2": "Death Dealers",
+      "matchDate": "2025-11-24T23:00:00.000Z",
+      "reportDate": "2025-11-25T22:20:40.401Z",
+      "division": "3",
+      "week": 100,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 157,
+          "team2Score": 291,
+          "screenshot": "/thebig4/season1/screenshots/ezquake002_1764112829812.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179720",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 278,
+          "team2Score": 131,
+          "screenshot": "/thebig4/season1/screenshots/niw_-_4on4_gg_vs_d2_-_dm2__001_1764112832172.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179726",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 270,
+          "team2Score": 136,
+          "screenshot": "/thebig4/season1/screenshots/niw_-_4on4_gg_vs_d2_-_dm3__001_1764112834028.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179732",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 4,
+          "name": "E1M2",
+          "team1Score": 201,
+          "team2Score": 220,
+          "screenshot": "/thebig4/season1/screenshots/niw_-_4on4_gg_vs_d2_-_e1m2__000_1764112836157.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179737",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 5,
+          "name": "E1M2",
+          "team1Score": 286,
+          "team2Score": 212,
+          "screenshot": "/thebig4/season1/screenshots/niw_-_4on4_gg_vs_d2_-_e1m2__001_1764112837912.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179744",
+          "winner": "Gubbgrottan"
+        }
+      ],
+      "overallScore": "3-2",
+      "winner": "Gubbgrottan"
+    }
+  },
+  "Fraggers_United_vs_Death_Dealers_Shadows_1763934920113": {
+    "success": true,
+    "matchReport": {
+      "id": "Fraggers_United_vs_Death_Dealers_Shadows_1763934920113",
+      "team1": "Fraggers United",
+      "team2": "Death Dealers Shadows",
+      "matchDate": "2025-11-22T23:00:00.000Z",
+      "reportDate": "2025-11-23T20:55:20.130Z",
+      "division": "4",
+      "week": 100,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 182,
+          "team2Score": 195,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_from_2025-11-23_22-52-54_1763934911714.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179150",
+          "winner": "Death Dealers Shadows"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 173,
+          "team2Score": 172,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_from_2025-11-23_22-53-20_1763934913941.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179155",
+          "winner": "Fraggers United"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 180,
+          "team2Score": 187,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_from_2025-11-23_22-53-26_1763934915918.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179159",
+          "winner": "Death Dealers Shadows"
+        },
+        {
+          "mapNumber": 4,
+          "name": "DM3",
+          "team1Score": 136,
+          "team2Score": 145,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_from_2025-11-23_22-53-32_1763934917553.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179162",
+          "winner": "Death Dealers Shadows"
+        }
+      ],
+      "overallScore": "1-3",
+      "winner": "Death Dealers Shadows"
+    }
+  },
+  "Koff_vs_Bear_Beer_Balalaika_1763933197496": {
+    "success": true,
+    "matchReport": {
+      "id": "Koff_vs_Bear_Beer_Balalaika_1763933197496",
+      "team1": "Koff",
+      "team2": "Bear Beer Balalaika",
+      "matchDate": "2025-11-22T23:00:00.000Z",
+      "reportDate": "2025-11-23T20:26:37.512Z",
+      "division": "3",
+      "week": 100,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 205,
+          "team2Score": 157,
+          "screenshot": "/thebig4/season1/screenshots/25-11-23_3b_vs_koff_schloss_000_1763933188017.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179119",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 251,
+          "team2Score": 138,
+          "screenshot": "/thebig4/season1/screenshots/25-11-23_3b_vs_koff_dm3_000_1763933190212.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179129",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 191,
+          "team2Score": 194,
+          "screenshot": "/thebig4/season1/screenshots/25-11-23_3b_vs_koff_dm2_000_1763933191779.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=179141",
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 4,
+          "name": "E1M2",
+          "team1Score": 191,
+          "team2Score": 255,
+          "screenshot": "/thebig4/season1/screenshots/25-11-23_3b_vs_koff_e1m2_000_1763933193360.jpg",
+          "demolink": null,
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 5,
+          "name": "DM2",
+          "team1Score": 245,
+          "team2Score": 154,
+          "screenshot": "/thebig4/season1/screenshots/25-11-23_3b_vs_koff_dm2_001_1763933194827.jpg",
+          "demolink": null,
+          "winner": "Koff"
+        }
+      ],
+      "overallScore": "3-2",
+      "winner": "Koff"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_RetroRockets_1763681847795": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_RetroRockets_1763681847795",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "RetroRockets",
+      "matchDate": "2025-11-19T23:00:00.000Z",
+      "reportDate": "2025-11-20T22:37:27.809Z",
+      "division": "4",
+      "week": 100,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 262,
+          "team2Score": 74,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmbild_2025-11-21_003011_1763681841806.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=178272",
+          "winner": "Tribe of Tjernobyl"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 193,
+          "team2Score": 172,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmbild_2025-11-21_003145_1763681843888.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=178285",
+          "winner": "Tribe of Tjernobyl"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 270,
+          "team2Score": 177,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmbild_2025-11-21_003358_1763681845521.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=178294",
+          "winner": "Tribe of Tjernobyl"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Tribe of Tjernobyl"
+    }
+  },
+  "The_Axemen_vs_Polonez_1763669182293": {
+    "success": true,
+    "matchReport": {
+      "id": "The_Axemen_vs_Polonez_1763669182293",
+      "team1": "The Axemen",
+      "team2": "Polonez",
+      "matchDate": "2025-11-19T23:00:00.000Z",
+      "reportDate": "2025-11-20T19:06:22.315Z",
+      "division": "2",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 269,
+          "team2Score": 222,
+          "screenshot": "/thebig4/season1/screenshots/e1m2_1763669172416.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177971",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 245,
+          "team2Score": 162,
+          "screenshot": "/thebig4/season1/screenshots/dm2_1763669174593.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177986",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 218,
+          "team2Score": 224,
+          "screenshot": "/thebig4/season1/screenshots/schloss_1_1763669176133.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=178000",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 4,
+          "name": "DM3",
+          "team1Score": 184,
+          "team2Score": 195,
+          "screenshot": "/thebig4/season1/screenshots/dm3_1763669177968.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=178008",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 5,
+          "name": "Schloss",
+          "team1Score": 219,
+          "team2Score": 204,
+          "screenshot": "/thebig4/season1/screenshots/schloss_2_1763669179642.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=178014",
+          "winner": "The Axemen"
+        }
+      ],
+      "overallScore": "3-2",
+      "winner": "The Axemen"
+    }
+  },
+  "WO301": {
+    "success": true,
+    "matchReport": {
+      "id": "WO301",
+      "team1": "Hell Xpress",
+      "team2": "Sick Kunts",
+      "matchDate": "2025-11-19T23:00:00.000Z",
+      "reportDate": "2025-11-20T18:49:52.684Z",
+      "division": "1",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 2,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 3,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Hell Xpress"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Hell Xpress"
+    }
+  },
+  "WO231": {
+    "success": true,
+    "matchReport": {
+      "id": "WO231",
+      "team1": "Sick Kunts",
+      "team2": "Black Book",
+      "matchDate": "2025-11-19T23:00:00.000Z",
+      "reportDate": "2025-11-20T13:24:51.000Z",
+      "division": "1",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "WO",
+          "team1Score": 0,
+          "team2Score": 1,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "WO",
+          "team1Score": 0,
+          "team2Score": 1,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 3,
+          "name": "WO",
+          "team1Score": 0,
+          "team2Score": 1,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Black Book"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Black Book"
+    }
+  },
+  "Bear_Beer_Balalaika_vs_Death_Dealers_1763590298135": {
+    "success": true,
+    "matchReport": {
+      "id": "Bear_Beer_Balalaika_vs_Death_Dealers_1763590298135",
+      "team1": "Bear Beer Balalaika",
+      "team2": "Death Dealers",
+      "matchDate": "2025-11-18T23:00:00.000Z",
+      "reportDate": "2025-11-19T21:11:38.155Z",
+      "division": "3",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 280,
+          "team2Score": 141,
+          "screenshot": "/thebig4/season1/screenshots/25-11-19_3b_vs_d2__dm3__000_1763590278143.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177961",
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 165,
+          "team2Score": 325,
+          "screenshot": "/thebig4/season1/screenshots/25-11-19_3b_vs_d2__schloss__000_1763590282747.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177974",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 201,
+          "team2Score": 242,
+          "screenshot": "/thebig4/season1/screenshots/25-11-19_3b_vs_d2__e1m2__000_1763590289818.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177987",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 4,
+          "name": "DM2",
+          "team1Score": 168,
+          "team2Score": 188,
+          "screenshot": "/thebig4/season1/screenshots/25-11-19_3b_vs_d2__dm2__000_1763590293678.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177997",
+          "winner": "Death Dealers"
+        }
+      ],
+      "overallScore": "1-3",
+      "winner": "Death Dealers"
+    }
+  },
+  "Koff_vs_Gubbgrottan_1763502057245": {
+    "success": true,
+    "matchReport": {
+      "id": "Koff_vs_Gubbgrottan_1763502057245",
+      "team1": "Koff",
+      "team2": "Gubbgrottan",
+      "matchDate": "2025-11-17T23:00:00.000Z",
+      "reportDate": "2025-11-18T20:40:57.259Z",
+      "division": "3",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 127,
+          "team2Score": 263,
+          "screenshot": "/thebig4/season1/screenshots/ggvskoffedm2map1_1763502009066.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177693",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 140,
+          "team2Score": 223,
+          "screenshot": "/thebig4/season1/screenshots/ggvskoffedm3map2_1763502013791.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177701",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 229,
+          "team2Score": 148,
+          "screenshot": "/thebig4/season1/screenshots/ggvskoffschlossmap3_1763502016999.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177708",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 4,
+          "name": "E1M2",
+          "team1Score": 160,
+          "team2Score": 222,
+          "screenshot": "/thebig4/season1/screenshots/ggvskoffe1m2map4_1763502020595.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177716",
+          "winner": "Gubbgrottan"
+        }
+      ],
+      "overallScore": "1-3",
+      "winner": "Gubbgrottan"
+    }
+  },
+  "the_Suicide_Quad_vs_Slackers_1763367820903": {
+    "success": true,
+    "matchReport": {
+      "id": "the_Suicide_Quad_vs_Slackers_1763367820903",
+      "team1": "the Suicide Quad",
+      "team2": "Slackers",
+      "matchDate": "2025-11-16T23:00:00.000Z",
+      "reportDate": "2025-11-17T07:23:40.917Z",
+      "division": "2",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 226,
+          "team2Score": 197,
+          "screenshot": "/thebig4/season1/screenshots/e1m2_1763367805568.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177189",
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 113,
+          "team2Score": 285,
+          "screenshot": "/thebig4/season1/screenshots/dm3_1763367810368.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177196",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 136,
+          "team2Score": 304,
+          "screenshot": "/thebig4/season1/screenshots/dm2_1763367813516.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177204",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 4,
+          "name": "Schloss",
+          "team1Score": 145,
+          "team2Score": 283,
+          "screenshot": "/thebig4/season1/screenshots/Schloss_1763367816619.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177210",
+          "winner": "Slackers"
+        }
+      ],
+      "overallScore": "1-3",
+      "winner": "Slackers"
+    }
+  },
+  "Suddendeath_vs_Hell_Xpress_1763331535855": {
+    "success": true,
+    "matchReport": {
+      "id": "Suddendeath_vs_Hell_Xpress_1763331535855",
+      "team1": "Suddendeath",
+      "team2": "Hell Xpress",
+      "matchDate": "2025-11-15T23:00:00.000Z",
+      "reportDate": "2025-11-16T21:18:55.868Z",
+      "division": "1",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 293,
+          "team2Score": 92,
+          "screenshot": "/thebig4/season1/screenshots/251116_4on4_-s-_vs__hx__dm3_000_1763331526152.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177180",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 263,
+          "team2Score": 178,
+          "screenshot": "/thebig4/season1/screenshots/251116_4on4_-s-_vs__hx__schloss_000_1763331528373.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177187",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 161,
+          "team2Score": 170,
+          "screenshot": "/thebig4/season1/screenshots/251116_4on4_-s-_vs__hx__dm2_000_1763331529926.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177195",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 4,
+          "name": "E1M2",
+          "team1Score": 222,
+          "team2Score": 235,
+          "screenshot": "/thebig4/season1/screenshots/251116_4on4_-s-_vs_hx_e1m2_000_1763332627020.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177203",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 5,
+          "name": "DM2",
+          "team1Score": 214,
+          "team2Score": 157,
+          "screenshot": "/thebig4/season1/screenshots/251116_4on4_-s-_vs_hx_dm2_001_1763332628620.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=177212",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "3-2",
+      "winner": "Suddendeath"
+    }
+  },
+  "Death_Dealers_Shadows_vs_RetroRockets_1763309916181": {
+    "success": true,
+    "matchReport": {
+      "id": "Death_Dealers_Shadows_vs_RetroRockets_1763309916181",
+      "team1": "Death Dealers Shadows",
+      "team2": "RetroRockets",
+      "matchDate": "2025-11-15T23:00:00.000Z",
+      "reportDate": "2025-11-16T15:18:36.198Z",
+      "division": "4",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 121,
+          "team2Score": 204,
+          "screenshot": "/thebig4/season1/screenshots/tro-d1_1763309909013.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=176285",
+          "winner": "RetroRockets"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 208,
+          "team2Score": 163,
+          "screenshot": "/thebig4/season1/screenshots/tro-d2_1763309910868.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=176299",
+          "winner": "Death Dealers Shadows"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 187,
+          "team2Score": 249,
+          "screenshot": "/thebig4/season1/screenshots/tro-d3_1763309912296.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=176316",
+          "winner": "RetroRockets"
+        },
+        {
+          "mapNumber": 4,
+          "name": "DM3",
+          "team1Score": 34,
+          "team2Score": 235,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmavbild_2025-11-16_kl._20.27.59_1763322024966.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=176325",
+          "winner": "RetroRockets"
+        }
+      ],
+      "overallScore": "1-3",
+      "winner": "RetroRockets"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_Fraggers_United_1763106420522": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_Fraggers_United_1763106420522",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "Fraggers United",
+      "matchDate": "2025-11-13T23:00:00.000Z",
+      "reportDate": "2025-11-14T06:47:00.535Z",
+      "division": "4",
+      "week": 99,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 190,
+          "team2Score": 123,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmavbild_2025-11-14_kl._08.43.15_1763106412734.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=176250",
+          "winner": "Tribe of Tjernobyl"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 193,
+          "team2Score": 188,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmavbild_2025-11-14_kl._08.43.06_1763106415464.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=176260",
+          "winner": "Tribe of Tjernobyl"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 302,
+          "team2Score": 136,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmavbild_2025-11-14_kl._08.42.50_1763106417540.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=176276",
+          "winner": "Tribe of Tjernobyl"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Tribe of Tjernobyl"
+    }
+  },
+  "WO225": {
+    "success": true,
+    "matchReport": {
+      "id": "WO225",
+      "team1": "Fraggers United",
+      "team2": "Slackers",
+      "matchDate": "2025-11-07T23:00:00.000Z",
+      "reportDate": "2025-11-08T08:05:20.974Z",
+      "division": "2",
+      "week": 6,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "WO",
+          "team1Score": 0,
+          "team2Score": 1,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 2,
+          "name": "WO",
+          "team1Score": 0,
+          "team2Score": 1,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "WO",
+          "team1Score": 0,
+          "team2Score": 1,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Slackers"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Slackers"
+    }
+  },
+  "WO229": {
+    "success": true,
+    "matchReport": {
+      "id": "WO229",
+      "team1": "Hell Xpress",
+      "team2": "Fraggers United",
+      "matchDate": "2025-11-07T23:00:00.000Z",
+      "reportDate": "2025-11-08T08:05:20.974Z",
+      "division": "2",
+      "week": 7,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 2,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 3,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Hell Xpress"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Hell Xpress"
+    }
+  },
+  "WO204": {
+    "success": true,
+    "matchReport": {
+      "id": "WO204",
+      "team1": "Sick Kunts",
+      "team2": "Fraggers United",
+      "matchDate": "2025-11-07T23:00:00.000Z",
+      "reportDate": "2025-11-08T08:05:20.974Z",
+      "division": "2",
+      "week": 1,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 2,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 3,
+          "name": "WO",
+          "team1Score": 1,
+          "team2Score": 0,
+          "screenshot": null,
+          "demolink": null,
+          "winner": "Sick Kunts"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Sick Kunts"
+    }
+  },
+  "Polonez_vs_Suddendeath_1762553749722": {
+    "success": true,
+    "matchReport": {
+      "id": "Polonez_vs_Suddendeath_1762553749722",
+      "team1": "Polonez",
+      "team2": "Suddendeath",
+      "matchDate": "2025-11-06T23:00:00.000Z",
+      "reportDate": "2025-11-07T21:15:49.738Z",
+      "division": "1",
+      "week": 4,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 159,
+          "team2Score": 215,
+          "screenshot": "/thebig4/season1/screenshots/251107_4on4_-s-_vs_pol_dm3_001_1762553737154.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=174110",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 191,
+          "team2Score": 239,
+          "screenshot": "/thebig4/season1/screenshots/251107_4on4_-s-_vs_pol_schloss_000_1762553739487.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=174132",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 108,
+          "team2Score": 315,
+          "screenshot": "/thebig4/season1/screenshots/251107_4on4_-s-_vs_pol_dm2_000_1762553746945.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=174151",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Suddendeath"
+    }
+  },
+  "Polonez_vs_Black_Book_1762464948816": {
+    "success": true,
+    "matchReport": {
+      "id": "Polonez_vs_Black_Book_1762464948816",
+      "team1": "Polonez",
+      "team2": "Black Book",
+      "matchDate": "2025-11-05T23:00:00.000Z",
+      "reportDate": "2025-11-06T20:35:48.828Z",
+      "division": "1",
+      "week": 6,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 176,
+          "team2Score": 296,
+          "screenshot": "/thebig4/season1/screenshots/25-11-06_pol_vs_Book__schloss__000_1762464941158.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173643",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 93,
+          "team2Score": 436,
+          "screenshot": "/thebig4/season1/screenshots/25-11-06_pol_vs_Book__dm2__000_1762464943979.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173658",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 184,
+          "team2Score": 272,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_2025-11-06_213521_1762464945935.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173679",
+          "winner": "Black Book"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Black Book"
+    }
+  },
+  "Gubbgrottan_vs_Sick_Kunts_1762463778556": {
+    "success": true,
+    "matchReport": {
+      "id": "Gubbgrottan_vs_Sick_Kunts_1762463778556",
+      "team1": "Gubbgrottan",
+      "team2": "Sick Kunts",
+      "matchDate": "2025-11-05T23:00:00.000Z",
+      "reportDate": "2025-11-06T20:16:18.569Z",
+      "division": "2",
+      "week": 6,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 256,
+          "team2Score": 170,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_gg-dm2-06_11_2025-21_07_000_1762463769772.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173639",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 138,
+          "team2Score": 325,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_gg-schloss-06_11_2025-21_30_000_1762463772509.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173652",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 165,
+          "team2Score": 200,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_gg-dm3-06_11_2025-21_52_000_1762463774939.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173670",
+          "winner": "Sick Kunts"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Sick Kunts"
+    }
+  },
+  "Gubbgrottan_vs_Fraggers_United_1762447786011": {
+    "success": true,
+    "matchReport": {
+      "id": "Gubbgrottan_vs_Fraggers_United_1762447786011",
+      "team1": "Gubbgrottan",
+      "team2": "Fraggers United",
+      "matchDate": "2025-11-05T23:00:00.000Z",
+      "reportDate": "2025-11-06T15:49:46.023Z",
+      "division": "2",
+      "week": 3,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 251,
+          "team2Score": 170,
+          "screenshot": "/thebig4/season1/screenshots/ggvsfuschlossmap1_1762447780255.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173403",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 290,
+          "team2Score": 127,
+          "screenshot": "/thebig4/season1/screenshots/ggvsfue1m2map2_1762447782069.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173415",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 482,
+          "team2Score": 33,
+          "screenshot": "/thebig4/season1/screenshots/ggvsfuedm2map3_1762447783615.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173428",
+          "winner": "Gubbgrottan"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Gubbgrottan"
+    }
+  },
+  "Death_Dealers_Shadows_vs_Bear_Beer_Balalaika_1762378061832": {
+    "success": true,
+    "matchReport": {
+      "id": "Death_Dealers_Shadows_vs_Bear_Beer_Balalaika_1762378061832",
+      "team1": "Death Dealers Shadows",
+      "team2": "Bear Beer Balalaika",
+      "matchDate": "2025-11-04T23:00:00.000Z",
+      "reportDate": "2025-11-05T20:27:41.845Z",
+      "division": "2",
+      "week": 6,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 133,
+          "team2Score": 300,
+          "screenshot": "/thebig4/season1/screenshots/25-11-05_3b_vs_d2s__dm2__000_1762378055115.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173407",
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 111,
+          "team2Score": 279,
+          "screenshot": "/thebig4/season1/screenshots/25-11-05_3b_vs_d2s__dm3__000_1762378057303.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173418",
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 178,
+          "team2Score": 254,
+          "screenshot": "/thebig4/season1/screenshots/25-11-06_3b_vs_d2s__schloss__000_1762378059249.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173434",
+          "winner": "Bear Beer Balalaika"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Bear Beer Balalaika"
+    }
+  },
+  "the_Suicide_Quad_vs_RetroRockets_1762377832886": {
+    "success": true,
+    "matchReport": {
+      "id": "the_Suicide_Quad_vs_RetroRockets_1762377832886",
+      "team1": "the Suicide Quad",
+      "team2": "RetroRockets",
+      "matchDate": "2025-11-04T23:00:00.000Z",
+      "reportDate": "2025-11-05T20:23:52.899Z",
+      "division": "1",
+      "week": 6,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 193,
+          "team2Score": 200,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs__tro_schloss_251105_000_1762377825365.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173405",
+          "winner": "RetroRockets"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 430,
+          "team2Score": 67,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs__tro_dm2_251105_000_1762377827887.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173416",
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 301,
+          "team2Score": 97,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs__tro_dm3_251105_000_1762377830221.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173432",
+          "winner": "the Suicide Quad"
+        }
+      ],
+      "overallScore": "2-1",
+      "winner": "the Suicide Quad"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_Polonez_1762295445644": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_Polonez_1762295445644",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "Polonez",
+      "matchDate": "2025-11-03T23:00:00.000Z",
+      "reportDate": "2025-11-04T21:30:45.657Z",
+      "division": "1",
+      "week": 3,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 112,
+          "team2Score": 314,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_tot_-_dm2__001_1762295437316.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173099",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 183,
+          "team2Score": 284,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_tot_-_e1m2__002_1762295440282.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173113",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 137,
+          "team2Score": 190,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_tot_-_dm3__001_1762295442549.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=173128",
+          "winner": "Polonez"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Polonez"
+    }
+  },
+  "Koff_vs_Polonez_1762212061396": {
+    "success": true,
+    "matchReport": {
+      "id": "Koff_vs_Polonez_1762212061396",
+      "team1": "Koff",
+      "team2": "Polonez",
+      "matchDate": "2025-11-02T23:00:00.000Z",
+      "reportDate": "2025-11-03T22:21:01.410Z",
+      "division": "1",
+      "week": 1,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 117,
+          "team2Score": 198,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_koff_-_dm2__002_1762212052503.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172771",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 232,
+          "team2Score": 208,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_koff_-_e1m2__002_1762212055674.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172777",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 135,
+          "team2Score": 223,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_koff_-_schloss__003_1762212058419.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172794",
+          "winner": "Polonez"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Polonez"
+    }
+  },
+  "Suddendeath_vs_Black_Book_1762207374109": {
+    "success": true,
+    "matchReport": {
+      "id": "Suddendeath_vs_Black_Book_1762207374109",
+      "team1": "Suddendeath",
+      "team2": "Black Book",
+      "matchDate": "2025-11-02T23:00:00.000Z",
+      "reportDate": "2025-11-03T21:02:54.122Z",
+      "division": "1",
+      "week": 7,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 187,
+          "team2Score": 190,
+          "screenshot": "/thebig4/season1/screenshots/251103_4on4_-s-_vs_Book_schloss_000_1762207358682.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172756",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 218,
+          "team2Score": 189,
+          "screenshot": "/thebig4/season1/screenshots/251103_4on4_-s-_vs_Book_dm3_000_1762207369437.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172765",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 258,
+          "team2Score": 213,
+          "screenshot": "/thebig4/season1/screenshots/251103_4on4_-s-_vs_Book_e1m2_000_1762207371291.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172774",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "2-1",
+      "winner": "Suddendeath"
+    }
+  },
+  "the_Suicide_Quad_vs_Polonez_1762124001981": {
+    "success": true,
+    "matchReport": {
+      "id": "the_Suicide_Quad_vs_Polonez_1762124001981",
+      "team1": "the Suicide Quad",
+      "team2": "Polonez",
+      "matchDate": "2025-11-01T23:00:00.000Z",
+      "reportDate": "2025-11-02T21:53:21.996Z",
+      "division": "1",
+      "week": 7,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 256,
+          "team2Score": 212,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_tSQ_-_e1m2__006_1762123993396.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172463",
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 195,
+          "team2Score": 257,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_tSQ_-_schloss__002_1762123996095.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172474",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 174,
+          "team2Score": 209,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs_tSQ_-_dm3__004_1762123999027.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172483",
+          "winner": "Polonez"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Polonez"
+    }
+  },
+  "Slackers_vs_The_Axemen_1762123047264": {
+    "success": true,
+    "matchReport": {
+      "id": "Slackers_vs_The_Axemen_1762123047264",
+      "team1": "Slackers",
+      "team2": "The Axemen",
+      "matchDate": "2025-11-01T23:00:00.000Z",
+      "reportDate": "2025-11-02T21:37:27.278Z",
+      "division": "2",
+      "week": 5,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 173,
+          "team2Score": 196,
+          "screenshot": "/thebig4/season1/screenshots/dm3_1762123041061.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172496",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 225,
+          "team2Score": 256,
+          "screenshot": "/thebig4/season1/screenshots/e1m2_1762123043169.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172504",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 277,
+          "team2Score": 157,
+          "screenshot": "/thebig4/season1/screenshots/dm2_1762123044824.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172513",
+          "winner": "Slackers"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "The Axemen"
+    }
+  },
+  "Death_Dealers_vs_Koff_1762037446585": {
+    "success": true,
+    "matchReport": {
+      "id": "Death_Dealers_vs_Koff_1762037446585",
+      "team1": "Death Dealers",
+      "team2": "Koff",
+      "matchDate": "2025-10-31T23:00:00.000Z",
+      "reportDate": "2025-11-01T21:50:46.599Z",
+      "division": "1",
+      "week": 3,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 176,
+          "team2Score": 184,
+          "screenshot": "/thebig4/season1/screenshots/25-11-01_d2_vs_koff_dm2_000_1762037439965.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172194",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 195,
+          "team2Score": 224,
+          "screenshot": "/thebig4/season1/screenshots/25-11-01_d2_vs_koff_schloss_000_1762037442321.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172203",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 176,
+          "team2Score": 245,
+          "screenshot": "/thebig4/season1/screenshots/25-11-02_d2_vs_koff_dm3_000_1762037443968.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=172208",
+          "winner": "Koff"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Koff"
+    }
+  },
+  "Black_Book_vs_the_Suicide_Quad_1761774428670": {
+    "success": true,
+    "matchReport": {
+      "id": "Black_Book_vs_the_Suicide_Quad_1761774428670",
+      "team1": "Black Book",
+      "team2": "the Suicide Quad",
+      "matchDate": "2025-10-28T23:00:00.000Z",
+      "reportDate": "2025-10-29T20:47:08.683Z",
+      "division": "1",
+      "week": 3,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 339,
+          "team2Score": 98,
+          "screenshot": "/thebig4/season1/screenshots/25-10-29_tSQ_vs_Book__schloss__000_1761774420484.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=171275",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 300,
+          "team2Score": 98,
+          "screenshot": "/thebig4/season1/screenshots/25-10-29_Book_vs_tSQ__dm2__000_1761774423295.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=171285",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 249,
+          "team2Score": 227,
+          "screenshot": "/thebig4/season1/screenshots/25-10-29_Book_vs_tSQ__e1m2__000_1761774425504.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=171303",
+          "winner": "Black Book"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Black Book"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_Black_Book_1761687427427": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_Black_Book_1761687427427",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "Black Book",
+      "matchDate": "2025-10-27T23:00:00.000Z",
+      "reportDate": "2025-10-28T20:37:07.440Z",
+      "division": "1",
+      "week": 2,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 91,
+          "team2Score": 283,
+          "screenshot": "/thebig4/season1/screenshots/dm3_1761687421744.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=170946",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 136,
+          "team2Score": 301,
+          "screenshot": "/thebig4/season1/screenshots/e1m2_1761687423548.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=170953",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 137,
+          "team2Score": 349,
+          "screenshot": "/thebig4/season1/screenshots/dm2_1761687424913.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=170967",
+          "winner": "Black Book"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Black Book"
+    }
+  },
+  "Black_Book_vs_Koff_1761513584355": {
+    "success": true,
+    "matchReport": {
+      "id": "Black_Book_vs_Koff_1761513584355",
+      "team1": "Black Book",
+      "team2": "Koff",
+      "matchDate": "2025-10-25T22:00:00.000Z",
+      "reportDate": "2025-10-26T20:19:44.367Z",
+      "division": "1",
+      "week": 4,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 259,
+          "team2Score": 170,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_2025-10-26_221844_1761513578649.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=170436",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 307,
+          "team2Score": 103,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_2025-10-26_221901_1761513580571.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=170449",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 360,
+          "team2Score": 149,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_2025-10-26_221751_1761513581934.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=170458",
+          "winner": "Black Book"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Black Book"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_Death_Dealers_1761266646379": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_Death_Dealers_1761266646379",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "Death Dealers",
+      "matchDate": "2025-10-23T22:00:00.000Z",
+      "reportDate": "2025-10-23T22:44:06.392Z",
+      "division": "1",
+      "week": 7,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 197,
+          "team2Score": 217,
+          "screenshot": "/thebig4/season1/screenshots/25-10-23_d2_vs_tot_e1m2_000_1761266635845.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=169100",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 86,
+          "team2Score": 339,
+          "screenshot": "/thebig4/season1/screenshots/25-10-23_d2_vs_tot_schloss_000_1761266639805.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=169112",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 143,
+          "team2Score": 208,
+          "screenshot": "/thebig4/season1/screenshots/25-10-23_d2_vs_tot_dm3_000_1761266643057.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=169124",
+          "winner": "Death Dealers"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Death Dealers"
+    }
+  },
+  "Gubbgrottan_vs_Hell_Xpress_1761250993695": {
+    "success": true,
+    "matchReport": {
+      "id": "Gubbgrottan_vs_Hell_Xpress_1761250993695",
+      "team1": "Gubbgrottan",
+      "team2": "Hell Xpress",
+      "matchDate": "2025-10-22T22:00:00.000Z",
+      "reportDate": "2025-10-23T18:23:13.707Z",
+      "division": "2",
+      "week": 4,
+      "approved": 1,
+      "commentsCount": 3,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 187,
+          "team2Score": 232,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_gg_-_schloss__001_1761250985149.jpg",
+          "demolink": "https://d.quake.world/ec3/ec38646d75e841b81b75480e27ddafaeceef23f11fb50ea38cfbc02e7789553f.mvd.gz ",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 148,
+          "team2Score": 308,
+          "screenshot": "/thebig4/season1/screenshots/25-10-23_gg_vs_hx_e1m2_000_1761250988705.jpg",
+          "demolink": "https://d.quake.world/83d/83d9eed3f63a5511d4ea442cfaa51049f79581afe8cd2e8cbfdf36fb74f1889c.mvd.gz ",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 87,
+          "team2Score": 322,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_gg_-_dm2__003_1761250990359.jpg",
+          "demolink": "https://d.quake.world/c30/c300a10fc40ad29f5e2aa41bb0e66d2d3ef39bc8f38a4fdc13cc8dec1c1b63d8.mvd.gz",
+          "winner": "Hell Xpress"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Hell Xpress"
+    }
+  },
+  "Polonez_vs_Death_Dealers_1761174866931": {
+    "success": true,
+    "matchReport": {
+      "id": "Polonez_vs_Death_Dealers_1761174866931",
+      "team1": "Polonez",
+      "team2": "Death Dealers",
+      "matchDate": "2025-10-21T22:00:00.000Z",
+      "reportDate": "2025-10-22T21:14:26.943Z",
+      "division": "1",
+      "week": 5,
+      "approved": 1,
+      "commentsCount": 3,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 222,
+          "team2Score": 201,
+          "screenshot": "/thebig4/season1/screenshots/25-10-22_pol_vs_d2__schloss__000_1761174858896.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168929",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 175,
+          "team2Score": 214,
+          "screenshot": "/thebig4/season1/screenshots/25-10-22_pol_vs_d2__dm2__000_1761174861808.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168941",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 171,
+          "team2Score": 198,
+          "screenshot": "/thebig4/season1/screenshots/25-10-22_pol_vs_d2__dm3__000_1761174863952.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168951",
+          "winner": "Death Dealers"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Death Dealers"
+    }
+  },
+  "Koff_vs_Suddendeath_1761165316402": {
+    "success": true,
+    "matchReport": {
+      "id": "Koff_vs_Suddendeath_1761165316402",
+      "team1": "Koff",
+      "team2": "Suddendeath",
+      "matchDate": "2025-10-21T22:00:00.000Z",
+      "reportDate": "2025-10-22T18:35:16.414Z",
+      "division": "1",
+      "week": 2,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 103,
+          "team2Score": 343,
+          "screenshot": "/thebig4/season1/screenshots/251022_4on4_-s-_vs_koff_dm3_000_1761165309623.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168857",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 105,
+          "team2Score": 317,
+          "screenshot": "/thebig4/season1/screenshots/251022_4on4_-s-_vs_koff_dm2_000_1761165311891.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168869",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 145,
+          "team2Score": 329,
+          "screenshot": "/thebig4/season1/screenshots/251022_4on4_-s-_vs_koff_schloss_000_1761165313762.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168885",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Suddendeath"
+    }
+  },
+  "The_Axemen_vs_Fraggers_United_1761162683140": {
+    "success": true,
+    "matchReport": {
+      "id": "The_Axemen_vs_Fraggers_United_1761162683140",
+      "team1": "The Axemen",
+      "team2": "Fraggers United",
+      "matchDate": "2025-10-21T22:00:00.000Z",
+      "reportDate": "2025-10-22T17:51:23.152Z",
+      "division": "2",
+      "week": 2,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 335,
+          "team2Score": 102,
+          "screenshot": "/thebig4/season1/screenshots/axe_fu_dm2_1761162676768.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168838",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 281,
+          "team2Score": 153,
+          "screenshot": "/thebig4/season1/screenshots/axe_fu_e1m2_1761162678978.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168847",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 295,
+          "team2Score": 156,
+          "screenshot": "/thebig4/season1/screenshots/axe_fu_schloss_1761162680614.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168855",
+          "winner": "The Axemen"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "The Axemen"
+    }
+  },
+  "Gubbgrottan_vs_Bear_Beer_Balalaika_1761077762162": {
+    "success": true,
+    "matchReport": {
+      "id": "Gubbgrottan_vs_Bear_Beer_Balalaika_1761077762162",
+      "team1": "Gubbgrottan",
+      "team2": "Bear Beer Balalaika",
+      "matchDate": "2025-10-20T22:00:00.000Z",
+      "reportDate": "2025-10-21T18:16:02.174Z",
+      "division": "2",
+      "week": 7,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 234,
+          "team2Score": 104,
+          "screenshot": "/thebig4/season1/screenshots/25-10-21_3b_vs_gg__dm2__000_1761077753565.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168552",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 159,
+          "team2Score": 214,
+          "screenshot": "/thebig4/season1/screenshots/25-10-21_3b_vs_gg__dm3__000_1761077756465.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168558",
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 163,
+          "team2Score": 271,
+          "screenshot": "/thebig4/season1/screenshots/25-10-21_3b_vs_gg__schloss__000_1761077758929.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168568",
+          "winner": "Bear Beer Balalaika"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Bear Beer Balalaika"
+    }
+  },
+  "Death_Dealers_vs_the_Suicide_Quad_1760996414493": {
+    "success": true,
+    "matchReport": {
+      "id": "Death_Dealers_vs_the_Suicide_Quad_1760996414493",
+      "team1": "Death Dealers",
+      "team2": "the Suicide Quad",
+      "matchDate": "2025-10-19T22:00:00.000Z",
+      "reportDate": "2025-10-20T19:40:14.506Z",
+      "division": "1",
+      "week": 2,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 147,
+          "team2Score": 258,
+          "screenshot": "/thebig4/season1/screenshots/ezquake227_1760996790945.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168319",
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 183,
+          "team2Score": 266,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs_d2_e1m2_251020_000_1760996409273.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168299",
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 309,
+          "team2Score": 137,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs_d2_schloss_251020_001_1760996411399.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168310",
+          "winner": "Death Dealers"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "the Suicide Quad"
+    }
+  },
+  "Slackers_vs_Sick_Kunts_1760909516316": {
+    "success": true,
+    "matchReport": {
+      "id": "Slackers_vs_Sick_Kunts_1760909516316",
+      "team1": "Slackers",
+      "team2": "Sick Kunts",
+      "matchDate": "2025-10-18T22:00:00.000Z",
+      "reportDate": "2025-10-19T19:31:56.365Z",
+      "division": "2",
+      "week": 4,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 327,
+          "team2Score": 88,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs__sr_-dm3-19_10_2025-22_17_000_1760909502109.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168081",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 184,
+          "team2Score": 283,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs__sr_-schloss-19_10_2025-22_41_000_1760909506033.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168085",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 167,
+          "team2Score": 252,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs__sr_-dm2-19_10_2025-23_03_000_1760909510047.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168089",
+          "winner": "Sick Kunts"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Sick Kunts"
+    }
+  },
+  "Koff_vs_RetroRockets_1760904766998": {
+    "success": true,
+    "matchReport": {
+      "id": "Koff_vs_RetroRockets_1760904766998",
+      "team1": "Koff",
+      "team2": "RetroRockets",
+      "matchDate": "2025-10-18T22:00:00.000Z",
+      "reportDate": "2025-10-19T18:12:47.046Z",
+      "division": "1",
+      "week": 7,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 277,
+          "team2Score": 131,
+          "screenshot": "/thebig4/season1/screenshots/25-10-19_koff_vs__tro_schloss_000_1760904752918.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168054",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 293,
+          "team2Score": 131,
+          "screenshot": "/thebig4/season1/screenshots/25-10-19_koff_vs_tro_e1m2_000_1760904757559.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168060",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 252,
+          "team2Score": 125,
+          "screenshot": "/thebig4/season1/screenshots/25-10-19_koff_vs_tro_dm3_000_1760904760946.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=168069",
+          "winner": "Koff"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Koff"
+    }
+  },
+  "Hell_Xpress_vs_The_Axemen_1760560652428": {
+    "success": true,
+    "matchReport": {
+      "id": "Hell_Xpress_vs_The_Axemen_1760560652428",
+      "team1": "Hell Xpress",
+      "team2": "The Axemen",
+      "matchDate": "2025-10-14T22:00:00.000Z",
+      "reportDate": "2025-10-15T18:37:32.477Z",
+      "division": "2",
+      "week": 6,
+      "approved": 1,
+      "commentsCount": 6,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 222,
+          "team2Score": 213,
+          "screenshot": "/thebig4/season1/screenshots/25-10-15_hx_vs_oeks_e1m2_000_1760560638861.jpg",
+          "demolink": " https://d.quake.world/c7b/c7b6859bb745e8efcc9f01424de516f8d754b9a382a87d600256daf279c81789.mvd.gz",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 189,
+          "team2Score": 166,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_oeks_-_dm2__000_1760560642481.jpg",
+          "demolink": "https://d.quake.world/ee5/ee5a80e35c371249ec7bfe09c531ff151ec659f1b430e781ec32d4fdb9ec2c51.mvd.gz",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 243,
+          "team2Score": 122,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_oeks_-_dm3__000_1760560646081.jpg",
+          "demolink": " https://d.quake.world/077/077f38e104825be378124508d9096c0a78e2ffb1eb9a4d07c81f07b141a3cd74.mvd.gz",
+          "winner": "Hell Xpress"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Hell Xpress"
+    }
+  },
+  "Death_Dealers_Shadows_vs_Slackers_1760473648420": {
+    "success": true,
+    "matchReport": {
+      "id": "Death_Dealers_Shadows_vs_Slackers_1760473648420",
+      "team1": "Death Dealers Shadows",
+      "team2": "Slackers",
+      "matchDate": "2025-10-13T22:00:00.000Z",
+      "reportDate": "2025-10-14T18:27:28.466Z",
+      "division": "2",
+      "week": 7,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 104,
+          "team2Score": 330,
+          "screenshot": "/thebig4/season1/screenshots/schloss_1760473635968.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166972",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 101,
+          "team2Score": 289,
+          "screenshot": "/thebig4/season1/screenshots/e1m2_1760473639249.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166982",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 64,
+          "team2Score": 421,
+          "screenshot": "/thebig4/season1/screenshots/dm2_1760473642668.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166995",
+          "winner": "Slackers"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Slackers"
+    }
+  },
+  "Fraggers_United_vs_Bear_Beer_Balalaika_1760469634026": {
+    "success": true,
+    "matchReport": {
+      "id": "Fraggers_United_vs_Bear_Beer_Balalaika_1760469634026",
+      "team1": "Fraggers United",
+      "team2": "Bear Beer Balalaika",
+      "matchDate": "2025-10-13T22:00:00.000Z",
+      "reportDate": "2025-10-14T17:20:34.072Z",
+      "division": "2",
+      "week": 5,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 87,
+          "team2Score": 286,
+          "screenshot": "/thebig4/season1/screenshots/25-10-14_3b_vs_-fu-__dm3__000_1760469620945.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166950",
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 136,
+          "team2Score": 339,
+          "screenshot": "/thebig4/season1/screenshots/25-10-14_3b_vs_-fu-__dm2__000_1760469624253.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166958",
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 141,
+          "team2Score": 306,
+          "screenshot": "/thebig4/season1/screenshots/25-10-14_3b_vs_-fu-__schloss__000_1760469627596.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166967",
+          "winner": "Bear Beer Balalaika"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Bear Beer Balalaika"
+    }
+  },
+  "Hell_Xpress_vs_Sick_Kunts_1760300693853": {
+    "success": true,
+    "matchReport": {
+      "id": "Hell_Xpress_vs_Sick_Kunts_1760300693853",
+      "team1": "Hell Xpress",
+      "team2": "Sick Kunts",
+      "matchDate": "2025-10-11T22:00:00.000Z",
+      "reportDate": "2025-10-12T18:24:53.963Z",
+      "division": "2",
+      "week": 5,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 341,
+          "team2Score": 121,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs__hx_-dm2-12_10_2025-21_09_000_1760300678024.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166494",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 205,
+          "team2Score": 252,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs__hx_-schloss-12_10_2025-21_33_000_1760300682221.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166503",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 214,
+          "team2Score": 232,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs__hx_-e1m2-12_10_2025-21_55_000_1760300687273.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=166511",
+          "winner": "Sick Kunts"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Sick Kunts"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_Suddendeath_1760041188910": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_Suddendeath_1760041188910",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "Suddendeath",
+      "matchDate": "2025-10-08T22:00:00.000Z",
+      "reportDate": "2025-10-09T18:19:48.958Z",
+      "division": "1",
+      "week": 5,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 115,
+          "team2Score": 236,
+          "screenshot": "/thebig4/season1/screenshots/251009_4on4_-s-_vs_tot_dm3_001_1760041175447.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165862",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 172,
+          "team2Score": 307,
+          "screenshot": "/thebig4/season1/screenshots/251009_4on4_-s-_vs_tot_e1m2_000_1760041179512.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165872",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 93,
+          "team2Score": 346,
+          "screenshot": "/thebig4/season1/screenshots/251009_4on4_-s-_vs_tot_dm2_000_1760041182703.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165878",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Suddendeath"
+    }
+  },
+  "RetroRockets_vs_Death_Dealers_1760011277074": {
+    "success": true,
+    "matchReport": {
+      "id": "RetroRockets_vs_Death_Dealers_1760011277074",
+      "team1": "RetroRockets",
+      "team2": "Death Dealers",
+      "matchDate": "2025-10-08T22:00:00.000Z",
+      "reportDate": "2025-10-09T10:01:17.121Z",
+      "division": "1",
+      "week": 4,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 135,
+          "team2Score": 342,
+          "screenshot": "/thebig4/season1/screenshots/25-10-08_d2_vs__tro__schloss__000_1760011261989.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165607",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 161,
+          "team2Score": 222,
+          "screenshot": "/thebig4/season1/screenshots/25-10-08__tro_vs_d2__dm3__000_1760011265816.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165613",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 186,
+          "team2Score": 267,
+          "screenshot": "/thebig4/season1/screenshots/25-10-08__tro_vs_d2__e1m2__000_1760011270024.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165624",
+          "winner": "Death Dealers"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Death Dealers"
+    }
+  },
+  "Sick_Kunts_vs_The_Axemen_1759868215558": {
+    "success": true,
+    "matchReport": {
+      "id": "Sick_Kunts_vs_The_Axemen_1759868215558",
+      "team1": "Sick Kunts",
+      "team2": "The Axemen",
+      "matchDate": "2025-10-06T22:00:00.000Z",
+      "reportDate": "2025-10-07T18:16:55.605Z",
+      "division": "2",
+      "week": 7,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 373,
+          "team2Score": 117,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_oeks-schloss-07_10_2025-21_07_000_1759868200238.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165329",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 260,
+          "team2Score": 244,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_oeks-e1m2-07_10_2025-21_29_000_1759868204783.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165335",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 175,
+          "team2Score": 235,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_oeks-dm3-07_10_2025-21_51_000_1759868209115.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165341",
+          "winner": "The Axemen"
+        }
+      ],
+      "overallScore": "2-1",
+      "winner": "Sick Kunts"
+    }
+  },
+  "RetroRockets_vs_Polonez_1759789854452": {
+    "success": true,
+    "matchReport": {
+      "id": "RetroRockets_vs_Polonez_1759789854452",
+      "team1": "RetroRockets",
+      "team2": "Polonez",
+      "matchDate": "2025-10-05T22:00:00.000Z",
+      "reportDate": "2025-10-06T20:30:54.500Z",
+      "division": "1",
+      "week": 2,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 99,
+          "team2Score": 306,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs__tro_-_schloss__000_1759789839351.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165114",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 187,
+          "team2Score": 275,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs__tro_-_e1m2__000_1759789843773.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165122",
+          "winner": "Polonez"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 96,
+          "team2Score": 285,
+          "screenshot": "/thebig4/season1/screenshots/maCLer_-_4on4_pol_vs__tro_-_dm3__000_1759789847594.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165128",
+          "winner": "Polonez"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Polonez"
+    }
+  },
+  "Gubbgrottan_vs_The_Axemen_1759781744291": {
+    "success": true,
+    "matchReport": {
+      "id": "Gubbgrottan_vs_The_Axemen_1759781744291",
+      "team1": "Gubbgrottan",
+      "team2": "The Axemen",
+      "matchDate": "2025-10-05T22:00:00.000Z",
+      "reportDate": "2025-10-06T18:15:44.338Z",
+      "division": "2",
+      "week": 1,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 263,
+          "team2Score": 225,
+          "screenshot": "/thebig4/season1/screenshots/ezquake430_1759781726476.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165102",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 290,
+          "team2Score": 107,
+          "screenshot": "/thebig4/season1/screenshots/ezquake431_1759781731669.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165109",
+          "winner": "Gubbgrottan"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 214,
+          "team2Score": 207,
+          "screenshot": "/thebig4/season1/screenshots/ezquake432_1759781737512.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=165117",
+          "winner": "Gubbgrottan"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Gubbgrottan"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_RetroRockets_1759748327408": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_RetroRockets_1759748327408",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "RetroRockets",
+      "matchDate": "2025-10-05T22:00:00.000Z",
+      "reportDate": "2025-10-06T08:58:47.455Z",
+      "division": "1",
+      "week": 1,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 204,
+          "team2Score": 140,
+          "screenshot": "/thebig4/season1/screenshots/IMG_8218_1759748312598.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164840",
+          "winner": "Tribe of Tjernobyl"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 249,
+          "team2Score": 122,
+          "screenshot": "/thebig4/season1/screenshots/IMG_8217_1759748316778.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164852",
+          "winner": "Tribe of Tjernobyl"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 238,
+          "team2Score": 191,
+          "screenshot": "/thebig4/season1/screenshots/IMG_8216_1759748320543.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164865",
+          "winner": "Tribe of Tjernobyl"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Tribe of Tjernobyl"
+    }
+  },
+  "Slackers_vs_Hell_Xpress_1759702696734": {
+    "success": true,
+    "matchReport": {
+      "id": "Slackers_vs_Hell_Xpress_1759702696734",
+      "team1": "Slackers",
+      "team2": "Hell Xpress",
+      "matchDate": "2025-10-04T22:00:00.000Z",
+      "reportDate": "2025-10-05T20:18:16.783Z",
+      "division": "2",
+      "week": 3,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 215,
+          "team2Score": 222,
+          "screenshot": "/thebig4/season1/screenshots/e1m2_1759702684534.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164856",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 249,
+          "team2Score": 104,
+          "screenshot": "/thebig4/season1/screenshots/dm3_1759702687544.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164866",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 235,
+          "team2Score": 166,
+          "screenshot": "/thebig4/season1/screenshots/schloss_1759702690585.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164877",
+          "winner": "Slackers"
+        }
+      ],
+      "overallScore": "2-1",
+      "winner": "Slackers"
+    }
+  },
+  "Fraggers_United_vs_Death_Dealers_Shadows_1759694156942": {
+    "success": true,
+    "matchReport": {
+      "id": "Fraggers_United_vs_Death_Dealers_Shadows_1759694156942",
+      "team1": "Fraggers United",
+      "team2": "Death Dealers Shadows",
+      "matchDate": "2025-10-04T22:00:00.000Z",
+      "reportDate": "2025-10-05T17:55:57.011Z",
+      "division": "2",
+      "week": 4,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 193,
+          "team2Score": 204,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmavbild_2025-10-06_kl._18.20.39_1759768148166.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164821",
+          "winner": "Death Dealers Shadows"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 259,
+          "team2Score": 208,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmavbild_2025-10-06_kl._18.19.57_1759768149778.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164832",
+          "winner": "Fraggers United"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 135,
+          "team2Score": 235,
+          "screenshot": "/thebig4/season1/screenshots/Sk_rmavbild_2025-10-06_kl._18.19.43_1759768151291.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=164844",
+          "winner": "Death Dealers Shadows"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Death Dealers Shadows"
+    }
+  },
+  "Suddendeath_vs_Death_Dealers_1759268590587": {
+    "success": true,
+    "matchReport": {
+      "id": "Suddendeath_vs_Death_Dealers_1759268590587",
+      "team1": "Suddendeath",
+      "team2": "Death Dealers",
+      "matchDate": "2025-09-29T22:00:00.000Z",
+      "reportDate": "2025-09-30T19:43:10.633Z",
+      "division": "1",
+      "week": 6,
+      "approved": 1,
+      "commentsCount": 5,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 280,
+          "team2Score": 127,
+          "screenshot": "/thebig4/season1/screenshots/250930_4on4_-s-_vs_d2_dm3_001_1759268577722.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163792",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 200,
+          "team2Score": 300,
+          "screenshot": "/thebig4/season1/screenshots/250930_4on4_-s-_vs_d2_schloss_001_1759268581045.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163799",
+          "winner": "Death Dealers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 257,
+          "team2Score": 193,
+          "screenshot": "/thebig4/season1/screenshots/250930_4on4_-s-_vs_d2_e1m2_000_1759268584293.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163805",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "2-1",
+      "winner": "Suddendeath"
+    }
+  },
+  "Black_Book_vs_RetroRockets_1759266356829": {
+    "success": true,
+    "matchReport": {
+      "id": "Black_Book_vs_RetroRockets_1759266356829",
+      "team1": "Black Book",
+      "team2": "RetroRockets",
+      "matchDate": "2025-09-29T22:00:00.000Z",
+      "reportDate": "2025-09-30T19:05:56.875Z",
+      "division": "1",
+      "week": 5,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 301,
+          "team2Score": 114,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_2025-09-30_220252_1759266342853.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163771",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 239,
+          "team2Score": 162,
+          "screenshot": "/thebig4/season1/screenshots/25-09-30__tro_vs_Book__e1m2__000_1759266346238.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163786",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 289,
+          "team2Score": 60,
+          "screenshot": "/thebig4/season1/screenshots/25-09-30__tro_vs_Book__dm3__000_1759266350293.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163793",
+          "winner": "Black Book"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Black Book"
+    }
+  },
+  "The_Axemen_vs_Bear_Beer_Balalaika_1759264814317": {
+    "success": true,
+    "matchReport": {
+      "id": "The_Axemen_vs_Bear_Beer_Balalaika_1759264814317",
+      "team1": "The Axemen",
+      "team2": "Bear Beer Balalaika",
+      "matchDate": "2025-09-29T22:00:00.000Z",
+      "reportDate": "2025-09-30T18:40:14.363Z",
+      "division": "2",
+      "week": 4,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 173,
+          "team2Score": 212,
+          "screenshot": "/thebig4/season1/screenshots/3b_axe_dm2_1759264805003.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163754",
+          "winner": "Bear Beer Balalaika"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 270,
+          "team2Score": 192,
+          "screenshot": "/thebig4/season1/screenshots/3b_axe_e1m2_1759264808275.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163767",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 198,
+          "team2Score": 187,
+          "screenshot": "/thebig4/season1/screenshots/IMG_1824_1759293867310.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163777",
+          "winner": "The Axemen"
+        }
+      ],
+      "overallScore": "2-1",
+      "winner": "The Axemen"
+    }
+  },
+  "Gubbgrottan_vs_Slackers_1759179747482": {
+    "success": true,
+    "matchReport": {
+      "id": "Gubbgrottan_vs_Slackers_1759179747482",
+      "team1": "Gubbgrottan",
+      "team2": "Slackers",
+      "matchDate": "2025-09-28T22:00:00.000Z",
+      "reportDate": "2025-09-29T19:02:27.528Z",
+      "division": "2",
+      "week": 2,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 121,
+          "team2Score": 308,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_2025-09-29_225737_1759179730035.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163514",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 173,
+          "team2Score": 276,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_2025-09-29_230021_1759179735513.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163521",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 194,
+          "team2Score": 182,
+          "screenshot": "/thebig4/season1/screenshots/Screenshot_2025-09-29_230120_1759179741082.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163529",
+          "winner": "Gubbgrottan"
+        }
+      ],
+      "overallScore": "1-2",
+      "winner": "Slackers"
+    }
+  },
+  "Suddendeath_vs_the_Suicide_Quad_1759178057416": {
+    "success": true,
+    "matchReport": {
+      "id": "Suddendeath_vs_the_Suicide_Quad_1759178057416",
+      "team1": "Suddendeath",
+      "team2": "the Suicide Quad",
+      "matchDate": "2025-09-28T22:00:00.000Z",
+      "reportDate": "2025-09-29T18:34:17.463Z",
+      "division": "1",
+      "week": 1,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 261,
+          "team2Score": 207,
+          "screenshot": "/thebig4/season1/screenshots/250929_4on4_-s-_vs_tSQ_e1m2_000_1759178044884.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163519",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 281,
+          "team2Score": 108,
+          "screenshot": "/thebig4/season1/screenshots/250929_4on4_-s-_vs_tSQ_dm3_000_1759178048320.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163526",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 298,
+          "team2Score": 160,
+          "screenshot": "/thebig4/season1/screenshots/250929_4on4_-s-_vs_tSQ_schloss_000_1759178051487.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163536",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Suddendeath"
+    }
+  },
+  "Bear_Beer_Balalaika_vs_Sick_Kunts_1759177899787": {
+    "success": true,
+    "matchReport": {
+      "id": "Bear_Beer_Balalaika_vs_Sick_Kunts_1759177899787",
+      "team1": "Bear Beer Balalaika",
+      "team2": "Sick Kunts",
+      "matchDate": "2025-09-28T22:00:00.000Z",
+      "reportDate": "2025-09-29T18:31:39.834Z",
+      "division": "2",
+      "week": 3,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 184,
+          "team2Score": 271,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_3b-dm2-29_09_2025-21_16_000_1759177884150.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163516",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 140,
+          "team2Score": 386,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_3b-schloss-29_09_2025-21_38_000_1759177888579.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163523",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 171,
+          "team2Score": 206,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_3b-dm3-29_09_2025-22_20_000_1759177893341.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163530",
+          "winner": "Sick Kunts"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Sick Kunts"
+    }
+  },
+  "The_Axemen_vs_Death_Dealers_Shadows_1759177848266": {
+    "success": true,
+    "matchReport": {
+      "id": "The_Axemen_vs_Death_Dealers_Shadows_1759177848266",
+      "team1": "The Axemen",
+      "team2": "Death Dealers Shadows",
+      "matchDate": "2025-09-28T22:00:00.000Z",
+      "reportDate": "2025-09-29T18:30:48.313Z",
+      "division": "2",
+      "week": 3,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 174,
+          "team2Score": 215,
+          "screenshot": "/thebig4/season1/screenshots/oeks_d2s_dm2_1759177834892.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163517",
+          "winner": "Death Dealers Shadows"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 316,
+          "team2Score": 159,
+          "screenshot": "/thebig4/season1/screenshots/oeks_d2s_e1m2_1759177838280.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163524",
+          "winner": "The Axemen"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 247,
+          "team2Score": 115,
+          "screenshot": "/thebig4/season1/screenshots/oeks_d2s_dm3_1759177841466.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=163535",
+          "winner": "The Axemen"
+        }
+      ],
+      "overallScore": "2-1",
+      "winner": "The Axemen"
+    }
+  },
+  "Bear_Beer_Balalaika_vs_Slackers_1758835234575": {
+    "success": true,
+    "matchReport": {
+      "id": "Bear_Beer_Balalaika_vs_Slackers_1758835234575",
+      "team1": "Bear Beer Balalaika",
+      "team2": "Slackers",
+      "matchDate": "2025-09-24T22:00:00.000Z",
+      "reportDate": "2025-09-25T19:20:34.624Z",
+      "division": "2",
+      "week": 1,
+      "approved": 1,
+      "commentsCount": 0,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "E1M2",
+          "team1Score": 144,
+          "team2Score": 314,
+          "screenshot": "/thebig4/season1/screenshots/e1m2_1758835222091.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162577",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 124,
+          "team2Score": 261,
+          "screenshot": "/thebig4/season1/screenshots/dm2_1758835225119.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162585",
+          "winner": "Slackers"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 121,
+          "team2Score": 282,
+          "screenshot": "/thebig4/season1/screenshots/dm3_1758835228392.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162591",
+          "winner": "Slackers"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Slackers"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_Koff_1758831999036": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_Koff_1758831999036",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "Koff",
+      "matchDate": "2025-09-24T22:00:00.000Z",
+      "reportDate": "2025-09-25T18:26:39.088Z",
+      "division": "1",
+      "week": 6,
+      "approved": 1,
+      "commentsCount": 3,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 88,
+          "team2Score": 220,
+          "screenshot": "/thebig4/season1/screenshots/25-09-25_koff_vs_tot_dm3_000_1758831986528.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162569",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 115,
+          "team2Score": 239,
+          "screenshot": "/thebig4/season1/screenshots/25-09-25_tot_vs_koff_schloss_000_1758831989497.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162575",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 196,
+          "team2Score": 198,
+          "screenshot": "/thebig4/season1/screenshots/25-09-25_tot_vs_koff_e1m2_000_1758831992598.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162581",
+          "winner": "Koff"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Koff"
+    }
+  },
+  "Death_Dealers_vs_Black_Book_1758749368283": {
+    "success": true,
+    "matchReport": {
+      "id": "Death_Dealers_vs_Black_Book_1758749368283",
+      "team1": "Death Dealers",
+      "team2": "Black Book",
+      "matchDate": "2025-09-23T22:00:00.000Z",
+      "reportDate": "2025-09-24T19:29:28.329Z",
+      "division": "1",
+      "week": 1,
+      "approved": 1,
+      "commentsCount": 4,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM3",
+          "team1Score": 150,
+          "team2Score": 249,
+          "screenshot": "/thebig4/season1/screenshots/25-09-24_d2_vs_Book__dm3__000_1758749355024.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162372",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM2",
+          "team1Score": 203,
+          "team2Score": 219,
+          "screenshot": "/thebig4/season1/screenshots/25-09-24_d2_vs_Book__dm2__000_1758749358642.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162376",
+          "winner": "Black Book"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 140,
+          "team2Score": 303,
+          "screenshot": "/thebig4/season1/screenshots/25-09-24_d2_vs_Book__schloss__000_1758749362262.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162385",
+          "winner": "Black Book"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Black Book"
+    }
+  },
+  "Sick_Kunts_vs_Death_Dealers_Shadows_1758743822524": {
+    "success": true,
+    "matchReport": {
+      "id": "Sick_Kunts_vs_Death_Dealers_Shadows_1758743822524",
+      "team1": "Sick Kunts",
+      "team2": "Death Dealers Shadows",
+      "matchDate": "2025-09-23T22:00:00.000Z",
+      "reportDate": "2025-09-24T17:57:02.574Z",
+      "division": "2",
+      "week": 2,
+      "approved": 1,
+      "commentsCount": 2,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 322,
+          "team2Score": 161,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_d2s-dm2-24_09_2025-20_36_000_1758743807739.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162338",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 416,
+          "team2Score": 108,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_d2s-schloss-24_09_2025-21_00_000_1758743811848.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162346",
+          "winner": "Sick Kunts"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 354,
+          "team2Score": 134,
+          "screenshot": "/thebig4/season1/screenshots/4on4-sk_vs_d2s-e1m2-24_09_2025-21_26_000_1758743815965.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162354",
+          "winner": "Sick Kunts"
+        }
+      ],
+      "overallScore": "3-0",
+      "winner": "Sick Kunts"
+    }
+  },
+  "RetroRockets_vs_Suddendeath_1758664106416": {
+    "success": true,
+    "matchReport": {
+      "id": "RetroRockets_vs_Suddendeath_1758664106416",
+      "team1": "RetroRockets",
+      "team2": "Suddendeath",
+      "matchDate": "2025-09-22T22:00:00.000Z",
+      "reportDate": "2025-09-23T19:48:26.462Z",
+      "division": "1",
+      "week": 3,
+      "approved": 1,
+      "commentsCount": 3,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "Schloss",
+          "team1Score": 86,
+          "team2Score": 374,
+          "screenshot": "/thebig4/season1/screenshots/250923_4on4_-s-_vs__tro_schloss_000_1758664094069.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162157",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 2,
+          "name": "E1M2",
+          "team1Score": 50,
+          "team2Score": 394,
+          "screenshot": "/thebig4/season1/screenshots/250923_4on4_-s-_vs__tro_e1m2_000_1758664097308.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162164",
+          "winner": "Suddendeath"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM2",
+          "team1Score": 45,
+          "team2Score": 457,
+          "screenshot": "/thebig4/season1/screenshots/250923_4on4_-s-_vs__tro_dm2_000_1758664100271.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=162168",
+          "winner": "Suddendeath"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Suddendeath"
+    }
+  },
+  "Bear_Beer_Balalaika_vs_Hell_Xpress_1758658753404": {
+    "success": true,
+    "matchReport": {
+      "id": "Bear_Beer_Balalaika_vs_Hell_Xpress_1758658753404",
+      "team1": "Bear Beer Balalaika",
+      "team2": "Hell Xpress",
+      "matchDate": "2025-09-22T22:00:00.000Z",
+      "reportDate": "2025-09-23T18:19:13.450Z",
+      "division": "2",
+      "week": 2,
+      "approved": 1,
+      "commentsCount": 1,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 119,
+          "team2Score": 268,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_3b_-_dm2__001_1758658733717.jpg",
+          "demolink": "https://d.quake.world/68a/68ab5086ce129f902079ecb4a61ed0718d7f1ceda35f5b59158992cbd626e6fb.mvd.gz",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 143,
+          "team2Score": 223,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_3b_-_dm3__001_1758658739511.jpg",
+          "demolink": " https://d.quake.world/64e/64e16fc4a7a4db5bf3969db1bc5fc7afff8b27a658b439d98d91d1ed8e367f25.mvd.gz",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 191,
+          "team2Score": 229,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_3b_-_e1m2__001_1758658746594.jpg",
+          "demolink": "https://d.quake.world/c88/c88571e75803a91a26124711b7a5e3534e98bf247303e9f74573eb4adea6cf57.mvd.gz",
+          "winner": "Hell Xpress"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Hell Xpress"
+    }
+  },
+  "Death_Dealers_Shadows_vs_Hell_Xpress_1758572558264": {
+    "success": true,
+    "matchReport": {
+      "id": "Death_Dealers_Shadows_vs_Hell_Xpress_1758572558264",
+      "team1": "Death Dealers Shadows",
+      "team2": "Hell Xpress",
+      "matchDate": "2025-09-21T22:00:00.000Z",
+      "reportDate": "2025-09-22T18:22:38.310Z",
+      "division": "2",
+      "week": 1,
+      "approved": 1,
+      "commentsCount": 3,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 45,
+          "team2Score": 457,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_d2s_-_dm2__000_1758572542558.jpg",
+          "demolink": "https://d.quake.world/4a6/4a6afd0b47cc7f127310bbb1e95d8977becad4ff52bfef871fd84a43699cf217.mvd.gz",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 37,
+          "team2Score": 250,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_d2s_-_dm3__000_1758572546599.jpg",
+          "demolink": "https://d.quake.world/799/799dd857846db02ece2c8d3a29bc26df9317e706f1bfe8ffa05100fba5aa5fdb.mvd.gz",
+          "winner": "Hell Xpress"
+        },
+        {
+          "mapNumber": 3,
+          "name": "Schloss",
+          "team1Score": 114,
+          "team2Score": 325,
+          "screenshot": "/thebig4/season1/screenshots/lars_eriks_mix_-_4on4__hx__vs_d2s_-_schloss__000_1758572550966.jpg",
+          "demolink": "https://d.quake.world/534/5342657da44f1e585d44739175e5772bc28b60fa8de4679c1ca50966e84b418a.mvd.gz",
+          "winner": "Hell Xpress"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "Hell Xpress"
+    }
+  },
+  "Tribe_of_Tjernobyl_vs_the_Suicide_Quad_1758490059049": {
+    "success": true,
+    "matchReport": {
+      "id": "Tribe_of_Tjernobyl_vs_the_Suicide_Quad_1758490059049",
+      "team1": "Tribe of Tjernobyl",
+      "team2": "the Suicide Quad",
+      "matchDate": "2025-09-20T22:00:00.000Z",
+      "reportDate": "2025-09-21T19:27:39.096Z",
+      "division": "1",
+      "week": 4,
+      "approved": 1,
+      "commentsCount": 3,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 157,
+          "team2Score": 217,
+          "screenshot": "/thebig4/season1/screenshots/25-09-21_tSQ_vs_tot_dm2_000_1758490043826.jpg",
+          "demolink": null,
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 2,
+          "name": "DM3",
+          "team1Score": 115,
+          "team2Score": 207,
+          "screenshot": "/thebig4/season1/screenshots/25-09-21_tot_vs_tSQ_dm3_000_1758490048613.jpg",
+          "demolink": null,
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 3,
+          "name": "E1M2",
+          "team1Score": 161,
+          "team2Score": 255,
+          "screenshot": "/thebig4/season1/screenshots/25-09-21_tot_vs_tSQ_e1m2_000_1758490052816.jpg",
+          "demolink": null,
+          "winner": "the Suicide Quad"
+        }
+      ],
+      "overallScore": "0-3",
+      "winner": "the Suicide Quad"
+    }
+  },
+  "the_Suicide_Quad_vs_Koff_1758055588863": {
+    "success": true,
+    "matchReport": {
+      "id": "the_Suicide_Quad_vs_Koff_1758055588863",
+      "team1": "the Suicide Quad",
+      "team2": "Koff",
+      "matchDate": "2025-09-15T22:00:00.000Z",
+      "reportDate": "2025-09-16T18:46:29.069Z",
+      "division": "1",
+      "week": 5,
+      "approved": 1,
+      "commentsCount": 5,
+      "maps": [
+        {
+          "mapNumber": 1,
+          "name": "DM2",
+          "team1Score": 228,
+          "team2Score": 128,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs_koff_dm2_250916_000_1758055581646.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=160669",
+          "winner": "the Suicide Quad"
+        },
+        {
+          "mapNumber": 2,
+          "name": "Schloss",
+          "team1Score": 163,
+          "team2Score": 201,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs_koff_schloss_250916_000_1758055585878.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=160677",
+          "winner": "Koff"
+        },
+        {
+          "mapNumber": 3,
+          "name": "DM3",
+          "team1Score": 187,
+          "team2Score": 155,
+          "screenshot": "/thebig4/season1/screenshots/4on4_tSQ_vs_koff_dm3_250916_000_1758055587199.jpg",
+          "demolink": "https://hub.quakeworld.nu/games/?gameId=160683",
+          "winner": "the Suicide Quad"
+        }
+      ],
+      "overallScore": "2-1",
+      "winner": "the Suicide Quad"
+    }
+  }
+}
