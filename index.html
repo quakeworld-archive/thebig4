@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Big 4 — QuakeWorld 4on4 TDM league</title>
+<meta name="description" content="Archived seasons of The Big 4, a QuakeWorld 4on4 TDM league. Standings, match reports, leaderboards, playoff brackets and map statistics.">
+<meta name="theme-color" content="#0f0a1a">
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Big 4 - QuakeWorld 4on4 TDM league">
+<meta property="og:description" content="Archived seasons of The Big 4, a QuakeWorld 4on4 TDM league.">
+<meta property="og:url" content="https://archive.quake.world/thebig4/">
+<meta property="og:image" content="https://archive.quake.world/thebig4/assets/tb4-s2.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #0f0a1a;
+    --cyan: #22d3ee;
+    --fuchsia: #d946ef;
+    --text: #e7e5e4;
+    --muted: #a8a29e;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.25rem;
+  }
+
+  /* Same treatment the season dashboards use for their backdrop. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: url('assets/tb4-bg.jpg') center / cover no-repeat fixed;
+    opacity: 0.11;
+    pointer-events: none;
+  }
+
+  main {
+    position: relative;
+    width: 100%;
+    max-width: 44rem;
+  }
+
+  header { text-align: center; margin-bottom: 3rem; }
+
+  h1 {
+    font-family: Bungee, Impact, sans-serif;
+    font-size: clamp(2.5rem, 9vw, 4.5rem);
+    line-height: 1;
+    margin: 0;
+    background: linear-gradient(100deg, var(--cyan), var(--fuchsia));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .tagline {
+    margin: 0.9rem 0 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .season {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.75rem 2.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 1rem;
+    background: linear-gradient(100deg, rgba(34, 211, 238, 0.05), rgba(217, 70, 239, 0.06));
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s, background 0.2s, transform 0.2s;
+  }
+
+  .season + .season { margin-top: 1rem; }
+
+  a.season:hover,
+  a.season:focus-visible {
+    border-color: rgba(217, 70, 239, 0.55);
+    background: rgba(217, 70, 239, 0.07);
+    transform: translateY(-2px);
+    outline: none;
+  }
+
+  a.season:focus-visible { box-shadow: 0 0 0 2px var(--cyan); }
+
+  .season img {
+    width: 7.5rem;
+    height: auto;
+    flex-shrink: 0;
+    filter: drop-shadow(0 0 14px rgba(217, 70, 239, 0.45));
+  }
+
+  .season-body { flex: 1; min-width: 0; }
+
+  .season h2 {
+    font-family: Bungee, Impact, sans-serif;
+    font-size: 1.65rem;
+    margin: 0;
+    background: linear-gradient(100deg, var(--cyan), var(--fuchsia));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .year { color: var(--muted); font-size: 0.9rem; margin: 0.35rem 0 0; }
+
+  .stats { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.875rem; }
+
+  .arrow { color: var(--fuchsia); font-size: 1.5rem; flex-shrink: 0; }
+
+  /* Season 1 is not published yet — same shape, no link. */
+  .season.pending { opacity: 0.4; background: rgba(255, 255, 255, 0.03); }
+  .season.pending h2 {
+    background: none;
+    color: var(--muted);
+    -webkit-text-fill-color: currentColor;
+  }
+
+  footer {
+    margin-top: 2.5rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    line-height: 1.8;
+  }
+
+  footer a { color: var(--cyan); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 30rem) {
+    .season { flex-direction: column; text-align: center; gap: 1rem; padding: 1.5rem; }
+    .arrow { display: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>The Big 4</h1>
+    <p class="tagline">QuakeWorld 4on4 TDM league</p>
+  </header>
+
+  <a class="season" href="season2/">
+    <img src="assets/tb4-s2.png" alt="">
+    <div class="season-body">
+      <h2>Season 2</h2>
+      <p class="year">2026</p>
+      <p class="stats">30 teams · 3 divisions · 163 matches · 5 maps</p>
+    </div>
+    <span class="arrow" aria-hidden="true">&rarr;</span>
+  </a>
+
+  <div class="season pending">
+    <div class="season-body">
+      <h2>Season 1</h2>
+      <p class="year">2025</p>
+      <p class="stats">Archive coming soon</p>
+    </div>
+  </div>
+
+  <footer>
+    Admins: Nas, Peppe, Åke Vader, djevulsk<br>
+    <a href="https://www.quakeworld.nu/wiki/The_Big_4/Season_1">Season 1 wiki</a> ·
+    <a href="https://www.quakeworld.nu/wiki/The_Big_4/Season_2">Season 2 wiki</a>
+  </footer>
+</main>
+</body>
+</html>
